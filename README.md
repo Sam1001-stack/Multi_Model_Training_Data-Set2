@@ -20,6 +20,7 @@ The vision tower and the tied token embeddings stay frozen. A LoRA on the text t
 | `configs/` | Stage 1, Stage 2, and inference settings |
 | `tools/` | Unchanged challenge scorer: `common.py`, `public_evaluate.py`, `validate_predictions.py` |
 | `results/` | Validation predictions, `validation_metrics.json`, and `IKIM_Qwen35_results.pdf` |
+| `results/screenshots/` | Screenshots of the measured scores and the results PDF |
 | `predictions/` | Blind caption and QA files |
 | `report.md` | Three-page write-up, written when scoring finishes |
 
@@ -89,6 +90,20 @@ python tools\validate_predictions.py --caption-inputs <data>\data\blind_caption_
   "stage2_caption_f1": 0.9791301169590644,
   "direct_sft": "not run"
 }
+
+### Result screenshots
+
+Measured headline scores from `results/validation_metrics.json`:
+
+![Measured validation metrics](results/screenshots/results_metrics_summary.png)
+
+Results PDF page 1 (`results/IKIM_Qwen35_results.pdf`):
+
+![Results PDF page 1](results/screenshots/results_pdf_page1.png)
+
+Results PDF page 2:
+
+![Results PDF page 2](results/screenshots/results_pdf_page2.png)
 
 ## Evaluation
 
