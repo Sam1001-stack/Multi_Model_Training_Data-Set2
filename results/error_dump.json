@@ -1,0 +1,3415 @@
+{
+  "baseline_qa": [
+    {
+      "id": "vqa_000002",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000001.png",
+      "question": "Which category has the highest value?",
+      "gold": "RAVEN",
+      "prediction": "Raven\n</think>"
+    },
+    {
+      "id": "vqa_000003",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000001.png",
+      "question": "How much larger is RAVEN than UMBER?",
+      "gold": "40",
+      "prediction": "83 - 43 = 40"
+    },
+    {
+      "id": "vqa_000004",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000001.png",
+      "question": "What is the sum of KESTREL and RAVEN?",
+      "gold": "129",
+      "prediction": "83 + 46 = 129"
+    },
+    {
+      "id": "vqa_000005",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000002.png",
+      "question": "What value is shown for HARBOR?",
+      "gold": "29",
+      "prediction": "29\n</think>"
+    },
+    {
+      "id": "vqa_000006",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000002.png",
+      "question": "Which category has the highest value?",
+      "gold": "MAPLE",
+      "prediction": "MAPLE\n</think>"
+    },
+    {
+      "id": "vqa_000007",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000002.png",
+      "question": "How much larger is MAPLE than HARBOR?",
+      "gold": "33",
+      "prediction": "62 - 29 = 33"
+    },
+    {
+      "id": "vqa_000008",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000002.png",
+      "question": "What is the sum of HARBOR and MAPLE?",
+      "gold": "91",
+      "prediction": "29 + 62 = 91"
+    },
+    {
+      "id": "vqa_000009",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000003.png",
+      "question": "What value is shown for LUMEN?",
+      "gold": "79",
+      "prediction": "79\n</think>"
+    },
+    {
+      "id": "vqa_000010",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000003.png",
+      "question": "Which category has the highest value?",
+      "gold": "XENON",
+      "prediction": "XENON\n</think>"
+    },
+    {
+      "id": "vqa_000011",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000003.png",
+      "question": "How much larger is XENON than WILLOW?",
+      "gold": "55",
+      "prediction": "85"
+    },
+    {
+      "id": "vqa_000012",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000003.png",
+      "question": "What is the sum of YARROW and LUMEN?",
+      "gold": "116",
+      "prediction": "37 + 79 = 116"
+    },
+    {
+      "id": "vqa_000013",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000004.png",
+      "question": "What value is shown for ALDER?",
+      "gold": "75",
+      "prediction": "75\n</think>"
+    },
+    {
+      "id": "vqa_000014",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000004.png",
+      "question": "Which category has the highest value?",
+      "gold": "DELTA",
+      "prediction": "DELTA\n</think>"
+    },
+    {
+      "id": "vqa_000015",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000004.png",
+      "question": "How much larger is DELTA than EMBER?",
+      "gold": "55",
+      "prediction": "85"
+    },
+    {
+      "id": "vqa_000016",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000004.png",
+      "question": "What is the sum of ALDER and EMBER?",
+      "gold": "109",
+      "prediction": "75 + 34 = 109\n</think>\n\n109"
+    },
+    {
+      "id": "vqa_000018",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000005.png",
+      "question": "Which category has the highest value?",
+      "gold": "YARROW",
+      "prediction": "YARROW\n</think>"
+    },
+    {
+      "id": "vqa_000019",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000005.png",
+      "question": "How much larger is YARROW than LUMEN?",
+      "gold": "38",
+      "prediction": "84"
+    },
+    {
+      "id": "vqa_000020",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000005.png",
+      "question": "What is the sum of NOVA and SOLAR?",
+      "gold": "119",
+      "prediction": "60"
+    },
+    {
+      "id": "vqa_000021",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000006.png",
+      "question": "What value is shown for HARBOR?",
+      "gold": "38",
+      "prediction": "38\n</think>"
+    },
+    {
+      "id": "vqa_000022",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000006.png",
+      "question": "Which category has the highest value?",
+      "gold": "PEBBLE",
+      "prediction": "PEBBLE\n</think>"
+    },
+    {
+      "id": "vqa_000023",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000006.png",
+      "question": "How much larger is PEBBLE than YARROW?",
+      "gold": "54",
+      "prediction": "83 - 29 = 54"
+    },
+    {
+      "id": "vqa_000024",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000006.png",
+      "question": "What is the sum of YARROW and WILLOW?",
+      "gold": "71",
+      "prediction": "38 + 42 = 80"
+    },
+    {
+      "id": "vqa_000026",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000007.png",
+      "question": "Which category has the highest value?",
+      "gold": "FALCON",
+      "prediction": "FALCON\n</think>"
+    },
+    {
+      "id": "vqa_000027",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000007.png",
+      "question": "How much larger is FALCON than KESTREL?",
+      "gold": "64",
+      "prediction": "81 - 17 = 64"
+    },
+    {
+      "id": "vqa_000028",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000007.png",
+      "question": "What is the sum of FALCON and EMBER?",
+      "gold": "129",
+      "prediction": "81 + 48 = 129\n</think>\n\n129"
+    },
+    {
+      "id": "vqa_000030",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000008.png",
+      "question": "Which category has the highest value?",
+      "gold": "QUARTZ",
+      "prediction": "QUARTZ\n</think>\n\nQUARTZ"
+    },
+    {
+      "id": "vqa_000031",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000008.png",
+      "question": "How much larger is QUARTZ than WILLOW?",
+      "gold": "60",
+      "prediction": "90"
+    },
+    {
+      "id": "vqa_000032",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000008.png",
+      "question": "What is the sum of WILLOW and QUARTZ?",
+      "gold": "120",
+      "prediction": "30 + 90 = 120"
+    },
+    {
+      "id": "vqa_000033",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000009.png",
+      "question": "What value is shown for BIRCH?",
+      "gold": "59",
+      "prediction": "59\n</think>"
+    },
+    {
+      "id": "vqa_000034",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000009.png",
+      "question": "Which category has the highest value?",
+      "gold": "VEGA",
+      "prediction": "Vega\n</think>\n\nVega"
+    },
+    {
+      "id": "vqa_000035",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000009.png",
+      "question": "How much larger is VEGA than HARBOR?",
+      "gold": "21",
+      "prediction": "70 - 49 = 21"
+    },
+    {
+      "id": "vqa_000036",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000009.png",
+      "question": "What is the sum of VEGA and JUNIPER?",
+      "gold": "132",
+      "prediction": "62 + 70 = 132"
+    },
+    {
+      "id": "vqa_000038",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000010.png",
+      "question": "Which category has the highest value?",
+      "gold": "CEDAR",
+      "prediction": "CEDAR\n</think>\n\nCEDAR"
+    },
+    {
+      "id": "vqa_000039",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000010.png",
+      "question": "How much larger is CEDAR than DELTA?",
+      "gold": "73",
+      "prediction": "87 - 14 = 73"
+    },
+    {
+      "id": "vqa_000040",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000010.png",
+      "question": "What is the sum of DELTA and GARNET?",
+      "gold": "38",
+      "prediction": "14 + 24 = 38\n</think>\n\n38"
+    },
+    {
+      "id": "vqa_000042",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000011.png",
+      "question": "Which category has the highest value?",
+      "gold": "IVORY",
+      "prediction": "IVORY\n</think>"
+    },
+    {
+      "id": "vqa_000043",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000011.png",
+      "question": "How much larger is IVORY than UMBER?",
+      "gold": "39",
+      "prediction": "72 - 33 = 39"
+    },
+    {
+      "id": "vqa_000044",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000011.png",
+      "question": "What is the sum of IVORY and WILLOW?",
+      "gold": "108",
+      "prediction": "72 + 36 = 108\n</think>\n\n108"
+    },
+    {
+      "id": "vqa_000045",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000012.png",
+      "question": "What value is shown for RAVEN?",
+      "gold": "46",
+      "prediction": "46\n</think>"
+    },
+    {
+      "id": "vqa_000046",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000012.png",
+      "question": "Which category has the highest value?",
+      "gold": "SOLAR",
+      "prediction": "SOLAR\n</think>"
+    },
+    {
+      "id": "vqa_000047",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000012.png",
+      "question": "How much larger is SOLAR than LUMEN?",
+      "gold": "50",
+      "prediction": "71 - 21 = 50"
+    },
+    {
+      "id": "vqa_000048",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000012.png",
+      "question": "What is the sum of LUMEN and RAVEN?",
+      "gold": "67",
+      "prediction": "27"
+    },
+    {
+      "id": "vqa_000050",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000013.png",
+      "question": "Which category has the highest value?",
+      "gold": "PEBBLE",
+      "prediction": "PEBBLE\n</think>"
+    },
+    {
+      "id": "vqa_000051",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000013.png",
+      "question": "How much larger is PEBBLE than LUMEN?",
+      "gold": "56",
+      "prediction": "96"
+    },
+    {
+      "id": "vqa_000052",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000013.png",
+      "question": "What is the sum of UMBER and LUMEN?",
+      "gold": "123",
+      "prediction": "89 + 34 = 123\n</think>\n\n123"
+    },
+    {
+      "id": "vqa_000054",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000014.png",
+      "question": "Which category has the highest value?",
+      "gold": "YARROW",
+      "prediction": "YARROW\n</think>\n\nYARROW"
+    },
+    {
+      "id": "vqa_000055",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000014.png",
+      "question": "How much larger is YARROW than QUARTZ?",
+      "gold": "51",
+      "prediction": "61"
+    },
+    {
+      "id": "vqa_000056",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000014.png",
+      "question": "What is the sum of PEBBLE and YARROW?",
+      "gold": "103",
+      "prediction": "31"
+    },
+    {
+      "id": "vqa_000058",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000015.png",
+      "question": "Which category has the highest value?",
+      "gold": "WILLOW",
+      "prediction": "WILLOW\n</think>\n\nWILLOW"
+    },
+    {
+      "id": "vqa_000059",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000015.png",
+      "question": "How much larger is WILLOW than KESTREL?",
+      "gold": "60",
+      "prediction": "81 - 21 = 60"
+    },
+    {
+      "id": "vqa_000060",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000015.png",
+      "question": "What is the sum of KESTREL and UMBER?",
+      "gold": "69",
+      "prediction": "21 + 48 = 69\n</think>\n\n69"
+    },
+    {
+      "id": "vqa_000061",
+      "family": "chart",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000016.png",
+      "question": "What value is shown for CEDAR?",
+      "gold": "79",
+      "prediction": "79\n</think>"
+    },
+    {
+      "id": "vqa_000062",
+      "family": "chart",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000016.png",
+      "question": "Which category has the highest value?",
+      "gold": "CEDAR",
+      "prediction": "Cedar\n</think>\n\nCedar"
+    },
+    {
+      "id": "vqa_000063",
+      "family": "chart",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000016.png",
+      "question": "How much larger is CEDAR than IVORY?",
+      "gold": "62",
+      "prediction": "79 - 17 = 62"
+    },
+    {
+      "id": "vqa_000064",
+      "family": "chart",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000016.png",
+      "question": "What is the sum of CEDAR and ONYX?",
+      "gold": "135",
+      "prediction": "79 + 56 = 135\n</think>\n\n135"
+    },
+    {
+      "id": "vqa_000066",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "question": "What is the total across all three columns for TUNDRA?",
+      "gold": "183",
+      "prediction": "89"
+    },
+    {
+      "id": "vqa_000067",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "SOLAR",
+      "prediction": "DELTA\n</think>"
+    },
+    {
+      "id": "vqa_000068",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "question": "What is the absolute difference between DELTA ALPHA and PEBBLE GAMMA?",
+      "gold": "33",
+      "prediction": "56"
+    },
+    {
+      "id": "vqa_000070",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000018.png",
+      "question": "What is the total across all three columns for ALDER?",
+      "gold": "98",
+      "prediction": "33"
+    },
+    {
+      "id": "vqa_000071",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000018.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "HARBOR",
+      "prediction": "HARBOR\n</think>\n\nHARBOR"
+    },
+    {
+      "id": "vqa_000072",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000018.png",
+      "question": "What is the absolute difference between HARBOR ALPHA and VEGA GAMMA?",
+      "gold": "61",
+      "prediction": "87"
+    },
+    {
+      "id": "vqa_000074",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000019.png",
+      "question": "What is the total across all three columns for NOVA?",
+      "gold": "106",
+      "prediction": "66"
+    },
+    {
+      "id": "vqa_000075",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000019.png",
+      "question": "Which group has the highest value in column ALPHA?",
+      "gold": "YARROW",
+      "prediction": "Yarrow\n</think>\n\nYarrow"
+    },
+    {
+      "id": "vqa_000076",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000019.png",
+      "question": "What is the absolute difference between NOVA ALPHA and YARROW ALPHA?",
+      "gold": "69",
+      "prediction": "20"
+    },
+    {
+      "id": "vqa_000078",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "question": "What is the total across all three columns for YARROW?",
+      "gold": "186",
+      "prediction": "88\n</think>"
+    },
+    {
+      "id": "vqa_000079",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "question": "Which group has the highest value in column ALPHA?",
+      "gold": "YARROW",
+      "prediction": "GARNET\n</think>\n\nGARNET"
+    },
+    {
+      "id": "vqa_000080",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "question": "What is the absolute difference between NOVA BETA and EMBER GAMMA?",
+      "gold": "19",
+      "prediction": "7"
+    },
+    {
+      "id": "vqa_000082",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000021.png",
+      "question": "What is the total across all three columns for MAPLE?",
+      "gold": "114",
+      "prediction": "58"
+    },
+    {
+      "id": "vqa_000083",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000021.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "NOVA",
+      "prediction": "NOVA\n</think>"
+    },
+    {
+      "id": "vqa_000084",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000021.png",
+      "question": "What is the absolute difference between MAPLE BETA and FALCON GAMMA?",
+      "gold": "42",
+      "prediction": "58"
+    },
+    {
+      "id": "vqa_000085",
+      "family": "table",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "question": "What is the value for CEDAR in column GAMMA?",
+      "gold": "85",
+      "prediction": "85\n</think>"
+    },
+    {
+      "id": "vqa_000086",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "question": "What is the total across all three columns for CEDAR?",
+      "gold": "191",
+      "prediction": "85"
+    },
+    {
+      "id": "vqa_000087",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "EMBER",
+      "prediction": "CEDAR\n</think>\n\nCEDAR"
+    },
+    {
+      "id": "vqa_000088",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "question": "What is the absolute difference between XENON BETA and XENON ALPHA?",
+      "gold": "32",
+      "prediction": "42"
+    },
+    {
+      "id": "vqa_000090",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "question": "What is the total across all three columns for KESTREL?",
+      "gold": "136",
+      "prediction": "41"
+    },
+    {
+      "id": "vqa_000091",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "question": "Which group has the highest value in column BETA?",
+      "gold": "ZEPHYR",
+      "prediction": "FALCON\n</think>\n\nFALCON"
+    },
+    {
+      "id": "vqa_000092",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "question": "What is the absolute difference between FALCON GAMMA and FALCON ALPHA?",
+      "gold": "30",
+      "prediction": "60"
+    },
+    {
+      "id": "vqa_000094",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000024.png",
+      "question": "What is the total across all three columns for ONYX?",
+      "gold": "113",
+      "prediction": "83"
+    },
+    {
+      "id": "vqa_000095",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000024.png",
+      "question": "Which group has the highest value in column BETA?",
+      "gold": "HARBOR",
+      "prediction": "PEBBLE\n</think>\n\nPEBBLE"
+    },
+    {
+      "id": "vqa_000096",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000024.png",
+      "question": "What is the absolute difference between HARBOR BETA and ONYX BETA?",
+      "gold": "39",
+      "prediction": "55"
+    },
+    {
+      "id": "vqa_000098",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "question": "What is the total across all three columns for RAVEN?",
+      "gold": "127",
+      "prediction": "59\n</think>"
+    },
+    {
+      "id": "vqa_000099",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "question": "Which group has the highest value in column BETA?",
+      "gold": "ZEPHYR",
+      "prediction": "Raven\n</think>\n\nRaven"
+    },
+    {
+      "id": "vqa_000100",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "question": "What is the absolute difference between ZEPHYR BETA and ZEPHYR ALPHA?",
+      "gold": "20",
+      "prediction": "30"
+    },
+    {
+      "id": "vqa_000101",
+      "family": "table",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "question": "What is the value for GARNET in column BETA?",
+      "gold": "25",
+      "prediction": "25\n</think>"
+    },
+    {
+      "id": "vqa_000102",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "question": "What is the total across all three columns for KESTREL?",
+      "gold": "79",
+      "prediction": "254\n</think>"
+    },
+    {
+      "id": "vqa_000103",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "question": "Which group has the highest value in column BETA?",
+      "gold": "ONYX",
+      "prediction": "GARNET\n</think>\n\nGARNET"
+    },
+    {
+      "id": "vqa_000104",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "question": "What is the absolute difference between KESTREL ALPHA and HARBOR GAMMA?",
+      "gold": "71",
+      "prediction": "11"
+    },
+    {
+      "id": "vqa_000105",
+      "family": "table",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "question": "What is the value for ZEPHYR in column BETA?",
+      "gold": "77",
+      "prediction": "77\n</think>"
+    },
+    {
+      "id": "vqa_000106",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "question": "What is the total across all three columns for VEGA?",
+      "gold": "197",
+      "prediction": "79\n</think>\n\n79"
+    },
+    {
+      "id": "vqa_000107",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "question": "Which group has the highest value in column ALPHA?",
+      "gold": "ZEPHYR",
+      "prediction": "FALCON\n</think>\n\nFALCON"
+    },
+    {
+      "id": "vqa_000108",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "question": "What is the absolute difference between ZEPHYR BETA and ALDER GAMMA?",
+      "gold": "4",
+      "prediction": "8"
+    },
+    {
+      "id": "vqa_000109",
+      "family": "table",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "question": "What is the value for WILLOW in column ALPHA?",
+      "gold": "21",
+      "prediction": "21\n</think>"
+    },
+    {
+      "id": "vqa_000110",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "question": "What is the total across all three columns for WILLOW?",
+      "gold": "111",
+      "prediction": "12"
+    },
+    {
+      "id": "vqa_000111",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "question": "Which group has the highest value in column ALPHA?",
+      "gold": "FALCON",
+      "prediction": "FALCON\n</think>\n\nFALCON"
+    },
+    {
+      "id": "vqa_000112",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "question": "What is the absolute difference between SOLAR BETA and WILLOW ALPHA?",
+      "gold": "4",
+      "prediction": "15"
+    },
+    {
+      "id": "vqa_000113",
+      "family": "table",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "question": "What is the value for IVORY in column BETA?",
+      "gold": "57",
+      "prediction": "57\n</think>"
+    },
+    {
+      "id": "vqa_000114",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "question": "What is the total across all three columns for QUARTZ?",
+      "gold": "202",
+      "prediction": "68"
+    },
+    {
+      "id": "vqa_000115",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "QUARTZ",
+      "prediction": "QUARTZ\n</think>\n\nQUARTZ"
+    },
+    {
+      "id": "vqa_000116",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "question": "What is the absolute difference between ONYX BETA and EMBER BETA?",
+      "gold": "6",
+      "prediction": "49"
+    },
+    {
+      "id": "vqa_000117",
+      "family": "table",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "question": "What is the value for SOLAR in column BETA?",
+      "gold": "61",
+      "prediction": "61\n</think>"
+    },
+    {
+      "id": "vqa_000118",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "question": "What is the total across all three columns for FALCON?",
+      "gold": "118",
+      "prediction": "14 + 82 + 22 = 118\n</think>\n\n118"
+    },
+    {
+      "id": "vqa_000119",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "question": "Which group has the highest value in column BETA?",
+      "gold": "FALCON",
+      "prediction": "FALCON\n</think>\n\nFALCON"
+    },
+    {
+      "id": "vqa_000120",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "question": "What is the absolute difference between FALCON GAMMA and SOLAR ALPHA?",
+      "gold": "40",
+      "prediction": "28"
+    },
+    {
+      "id": "vqa_000122",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000031.png",
+      "question": "What is the total across all three columns for WILLOW?",
+      "gold": "122",
+      "prediction": "13 + 52 + 57 = 122\n</think>\n\n122"
+    },
+    {
+      "id": "vqa_000123",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000031.png",
+      "question": "Which group has the highest value in column ALPHA?",
+      "gold": "YARROW",
+      "prediction": "GARNET\n</think>\n\nGARNET"
+    },
+    {
+      "id": "vqa_000126",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "question": "What is the total across all three columns for QUARTZ?",
+      "gold": "162",
+      "prediction": "26"
+    },
+    {
+      "id": "vqa_000127",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "KESTREL",
+      "prediction": "KESTREL\n</think>"
+    },
+    {
+      "id": "vqa_000128",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "question": "What is the absolute difference between LUMEN ALPHA and KESTREL ALPHA?",
+      "gold": "2",
+      "prediction": "8"
+    },
+    {
+      "id": "vqa_000129",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000033.png",
+      "question": "What is the record code?",
+      "gold": "SA-722",
+      "prediction": "SA-722\n</think>"
+    },
+    {
+      "id": "vqa_000130",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000033.png",
+      "question": "What is the count plus 5?",
+      "gold": "42",
+      "prediction": "37 + 5 = 42\n</think>\n\n42"
+    },
+    {
+      "id": "vqa_000131",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000033.png",
+      "question": "What is the status?",
+      "gold": "OPEN",
+      "prediction": "OPEN\n</think>"
+    },
+    {
+      "id": "vqa_000132",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000033.png",
+      "question": "Who is the owner?",
+      "gold": "ALDER",
+      "prediction": "ALDER\n</think>"
+    },
+    {
+      "id": "vqa_000133",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000034.png",
+      "question": "What is the record code?",
+      "gold": "KG-130",
+      "prediction": "KG-130\n</think>"
+    },
+    {
+      "id": "vqa_000134",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000034.png",
+      "question": "What is the count plus 5?",
+      "gold": "59",
+      "prediction": "59\n</think>"
+    },
+    {
+      "id": "vqa_000135",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000034.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000136",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000034.png",
+      "question": "Who is the owner?",
+      "gold": "GARNET",
+      "prediction": "GARNET\n</think>"
+    },
+    {
+      "id": "vqa_000137",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000035.png",
+      "question": "What is the record code?",
+      "gold": "KC-462",
+      "prediction": "KC-462\n</think>"
+    },
+    {
+      "id": "vqa_000138",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000035.png",
+      "question": "What is the count plus 5?",
+      "gold": "87",
+      "prediction": "87\n</think>"
+    },
+    {
+      "id": "vqa_000139",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000035.png",
+      "question": "What is the status?",
+      "gold": "OPEN",
+      "prediction": "OPEN\n</think>"
+    },
+    {
+      "id": "vqa_000140",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000035.png",
+      "question": "Who is the owner?",
+      "gold": "ONYX",
+      "prediction": "ONYX\n</think>"
+    },
+    {
+      "id": "vqa_000141",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000036.png",
+      "question": "What is the record code?",
+      "gold": "RD-295",
+      "prediction": "RD-295\n</think>"
+    },
+    {
+      "id": "vqa_000142",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000036.png",
+      "question": "What is the count plus 5?",
+      "gold": "89",
+      "prediction": "89\n</think>"
+    },
+    {
+      "id": "vqa_000143",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000036.png",
+      "question": "What is the status?",
+      "gold": "OPEN",
+      "prediction": "OPEN\n</think>"
+    },
+    {
+      "id": "vqa_000144",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000036.png",
+      "question": "Who is the owner?",
+      "gold": "ZEPHYR",
+      "prediction": "ZEPHYR\n</think>"
+    },
+    {
+      "id": "vqa_000145",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000037.png",
+      "question": "What is the record code?",
+      "gold": "PC-350",
+      "prediction": "PC-350\n</think>"
+    },
+    {
+      "id": "vqa_000147",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000037.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000148",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000037.png",
+      "question": "Who is the owner?",
+      "gold": "LUMEN",
+      "prediction": "LUMEN\n</think>"
+    },
+    {
+      "id": "vqa_000149",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000038.png",
+      "question": "What is the record code?",
+      "gold": "XG-554",
+      "prediction": "XG-554\n</think>"
+    },
+    {
+      "id": "vqa_000150",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000038.png",
+      "question": "What is the count plus 5?",
+      "gold": "38",
+      "prediction": "38\n</think>"
+    },
+    {
+      "id": "vqa_000151",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000038.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000152",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000038.png",
+      "question": "Who is the owner?",
+      "gold": "WILLOW",
+      "prediction": "WILLOW\n</think>"
+    },
+    {
+      "id": "vqa_000153",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000039.png",
+      "question": "What is the record code?",
+      "gold": "XK-160",
+      "prediction": "XX-160\n</think>"
+    },
+    {
+      "id": "vqa_000154",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000039.png",
+      "question": "What is the count plus 5?",
+      "gold": "48",
+      "prediction": "48\n</think>"
+    },
+    {
+      "id": "vqa_000155",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000039.png",
+      "question": "What is the status?",
+      "gold": "REVIEW",
+      "prediction": "REVIEW\n</think>"
+    },
+    {
+      "id": "vqa_000156",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000039.png",
+      "question": "Who is the owner?",
+      "gold": "CEDAR",
+      "prediction": "CEDAR\n</think>"
+    },
+    {
+      "id": "vqa_000157",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000040.png",
+      "question": "What is the record code?",
+      "gold": "NG-312",
+      "prediction": "NG-312\n</think>"
+    },
+    {
+      "id": "vqa_000158",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000040.png",
+      "question": "What is the count plus 5?",
+      "gold": "91",
+      "prediction": "86 + 5 = 91\n</think>\n\n91"
+    },
+    {
+      "id": "vqa_000159",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000040.png",
+      "question": "What is the status?",
+      "gold": "REVIEW",
+      "prediction": "REVIEW\n</think>"
+    },
+    {
+      "id": "vqa_000160",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000040.png",
+      "question": "Who is the owner?",
+      "gold": "GARNET",
+      "prediction": "GARNET\n</think>"
+    },
+    {
+      "id": "vqa_000161",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000041.png",
+      "question": "What is the record code?",
+      "gold": "NC-528",
+      "prediction": "NC-528\n</think>"
+    },
+    {
+      "id": "vqa_000162",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000041.png",
+      "question": "What is the count plus 5?",
+      "gold": "25",
+      "prediction": "25\n</think>"
+    },
+    {
+      "id": "vqa_000163",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000041.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000164",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000041.png",
+      "question": "Who is the owner?",
+      "gold": "LUMEN",
+      "prediction": "LUMEN\n</think>"
+    },
+    {
+      "id": "vqa_000165",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000042.png",
+      "question": "What is the record code?",
+      "gold": "NB-693",
+      "prediction": "NB-693\n</think>"
+    },
+    {
+      "id": "vqa_000166",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000042.png",
+      "question": "What is the count plus 5?",
+      "gold": "91",
+      "prediction": "86 + 5 = 91\n</think>\n\n91"
+    },
+    {
+      "id": "vqa_000167",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000042.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000168",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000042.png",
+      "question": "Who is the owner?",
+      "gold": "RAVEN",
+      "prediction": "RAVEN\n</think>"
+    },
+    {
+      "id": "vqa_000169",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000043.png",
+      "question": "What is the record code?",
+      "gold": "PK-194",
+      "prediction": "PK-194\n</think>"
+    },
+    {
+      "id": "vqa_000170",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000043.png",
+      "question": "What is the count plus 5?",
+      "gold": "71",
+      "prediction": "61\n</think>"
+    },
+    {
+      "id": "vqa_000171",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000043.png",
+      "question": "What is the status?",
+      "gold": "OPEN",
+      "prediction": "OPEN\n</think>"
+    },
+    {
+      "id": "vqa_000172",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000043.png",
+      "question": "Who is the owner?",
+      "gold": "NOVA",
+      "prediction": "NOVA\n</think>"
+    },
+    {
+      "id": "vqa_000173",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000044.png",
+      "question": "What is the record code?",
+      "gold": "WK-979",
+      "prediction": "WK-979\n</think>"
+    },
+    {
+      "id": "vqa_000174",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000044.png",
+      "question": "What is the count plus 5?",
+      "gold": "98",
+      "prediction": "98\n</think>"
+    },
+    {
+      "id": "vqa_000175",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000044.png",
+      "question": "What is the status?",
+      "gold": "REVIEW",
+      "prediction": "REVIEW\n</think>"
+    },
+    {
+      "id": "vqa_000176",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000044.png",
+      "question": "Who is the owner?",
+      "gold": "VEGA",
+      "prediction": "VEGA\n</think>"
+    },
+    {
+      "id": "vqa_000177",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000045.png",
+      "question": "What is the record code?",
+      "gold": "KB-848",
+      "prediction": "KB - 848\n</think>"
+    },
+    {
+      "id": "vqa_000178",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000045.png",
+      "question": "What is the count plus 5?",
+      "gold": "40",
+      "prediction": "30\n</think>"
+    },
+    {
+      "id": "vqa_000179",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000045.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000180",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000045.png",
+      "question": "Who is the owner?",
+      "gold": "GARNET",
+      "prediction": "GARNET\n</think>"
+    },
+    {
+      "id": "vqa_000181",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000046.png",
+      "question": "What is the record code?",
+      "gold": "NJ-482",
+      "prediction": "NJ-482\n</think>"
+    },
+    {
+      "id": "vqa_000183",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000046.png",
+      "question": "What is the status?",
+      "gold": "REVIEW",
+      "prediction": "REVIEW\n</think>"
+    },
+    {
+      "id": "vqa_000184",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000046.png",
+      "question": "Who is the owner?",
+      "gold": "ONYX",
+      "prediction": "ONYX\n</think>"
+    },
+    {
+      "id": "vqa_000185",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000047.png",
+      "question": "What is the record code?",
+      "gold": "VC-557",
+      "prediction": "VC-557\n</think>"
+    },
+    {
+      "id": "vqa_000186",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000047.png",
+      "question": "What is the count plus 5?",
+      "gold": "35",
+      "prediction": "35\n</think>"
+    },
+    {
+      "id": "vqa_000187",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000047.png",
+      "question": "What is the status?",
+      "gold": "REVIEW",
+      "prediction": "REVIEW\n</think>"
+    },
+    {
+      "id": "vqa_000188",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000047.png",
+      "question": "Who is the owner?",
+      "gold": "IVORY",
+      "prediction": "IVORY\n</think>"
+    },
+    {
+      "id": "vqa_000189",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000048.png",
+      "question": "What is the record code?",
+      "gold": "WA-132",
+      "prediction": "WA-132\n</think>"
+    },
+    {
+      "id": "vqa_000190",
+      "family": "form",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000048.png",
+      "question": "What is the count plus 5?",
+      "gold": "35",
+      "prediction": "35\n</think>"
+    },
+    {
+      "id": "vqa_000191",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000048.png",
+      "question": "What is the status?",
+      "gold": "CLOSED",
+      "prediction": "CLOSED\n</think>"
+    },
+    {
+      "id": "vqa_000192",
+      "family": "form",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000048.png",
+      "question": "Who is the owner?",
+      "gold": "MAPLE",
+      "prediction": "MAPLE\n</think>"
+    },
+    {
+      "id": "vqa_000193",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000049.png",
+      "question": "Which step comes first?",
+      "gold": "XENON",
+      "prediction": "XENON\n</think>"
+    },
+    {
+      "id": "vqa_000194",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000049.png",
+      "question": "Which step comes immediately after ONYX?",
+      "gold": "RAVEN",
+      "prediction": "Raven\n</think>"
+    },
+    {
+      "id": "vqa_000195",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000049.png",
+      "question": "What score is assigned to XENON?",
+      "gold": "58",
+      "prediction": "58\n</think>"
+    },
+    {
+      "id": "vqa_000196",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000049.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "107",
+      "prediction": "59\n</think>"
+    },
+    {
+      "id": "vqa_000197",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000050.png",
+      "question": "Which step comes first?",
+      "gold": "IVORY",
+      "prediction": "IVORY\n</think>"
+    },
+    {
+      "id": "vqa_000198",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000050.png",
+      "question": "Which step comes immediately after LUMEN?",
+      "gold": "KESTREL",
+      "prediction": "KESTREL\n</think>"
+    },
+    {
+      "id": "vqa_000199",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000050.png",
+      "question": "What score is assigned to IVORY?",
+      "gold": "66",
+      "prediction": "66\n</think>"
+    },
+    {
+      "id": "vqa_000200",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000050.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "115",
+      "prediction": "65"
+    },
+    {
+      "id": "vqa_000201",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000051.png",
+      "question": "Which step comes first?",
+      "gold": "ONYX",
+      "prediction": "ONyx\n</think>"
+    },
+    {
+      "id": "vqa_000202",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000051.png",
+      "question": "Which step comes immediately after DELTA?",
+      "gold": "QUARTZ",
+      "prediction": "QUARTZ\n</think>"
+    },
+    {
+      "id": "vqa_000203",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000051.png",
+      "question": "What score is assigned to IVORY?",
+      "gold": "27",
+      "prediction": "27\n</think>"
+    },
+    {
+      "id": "vqa_000204",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000051.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "113",
+      "prediction": "83\n</think>"
+    },
+    {
+      "id": "vqa_000205",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000052.png",
+      "question": "Which step comes first?",
+      "gold": "KESTREL",
+      "prediction": "KESTREL\n</think>"
+    },
+    {
+      "id": "vqa_000206",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000052.png",
+      "question": "Which step comes immediately after XENON?",
+      "gold": "ALDER",
+      "prediction": "ALDER\n</think>"
+    },
+    {
+      "id": "vqa_000207",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000052.png",
+      "question": "What score is assigned to XENON?",
+      "gold": "83",
+      "prediction": "83\n</think>"
+    },
+    {
+      "id": "vqa_000208",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000052.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "123",
+      "prediction": "37\n</think>"
+    },
+    {
+      "id": "vqa_000209",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000053.png",
+      "question": "Which step comes first?",
+      "gold": "IVORY",
+      "prediction": "IVORY\n</think>"
+    },
+    {
+      "id": "vqa_000210",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000053.png",
+      "question": "Which step comes immediately after ALDER?",
+      "gold": "LUMEN",
+      "prediction": "LUMEN\n</think>"
+    },
+    {
+      "id": "vqa_000211",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000053.png",
+      "question": "What score is assigned to IVORY?",
+      "gold": "51",
+      "prediction": "51\n</think>"
+    },
+    {
+      "id": "vqa_000212",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000053.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "88",
+      "prediction": "51 + 37 = 88\n</think>\n\n88"
+    },
+    {
+      "id": "vqa_000213",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000054.png",
+      "question": "Which step comes first?",
+      "gold": "IVORY",
+      "prediction": "IVORY\n</think>"
+    },
+    {
+      "id": "vqa_000214",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000054.png",
+      "question": "Which step comes immediately after KESTREL?",
+      "gold": "QUARTZ",
+      "prediction": "QUARTZ\n</think>"
+    },
+    {
+      "id": "vqa_000215",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000054.png",
+      "question": "What score is assigned to KESTREL?",
+      "gold": "22",
+      "prediction": "22\n</think>"
+    },
+    {
+      "id": "vqa_000216",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000054.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "57",
+      "prediction": "27"
+    },
+    {
+      "id": "vqa_000217",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000055.png",
+      "question": "Which step comes first?",
+      "gold": "NOVA",
+      "prediction": "NOVA\n</think>"
+    },
+    {
+      "id": "vqa_000218",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000055.png",
+      "question": "Which step comes immediately after TUNDRA?",
+      "gold": "EMBER",
+      "prediction": "EMBER\n</think>"
+    },
+    {
+      "id": "vqa_000219",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000055.png",
+      "question": "What score is assigned to UMBER?",
+      "gold": "68",
+      "prediction": "68\n</think>"
+    },
+    {
+      "id": "vqa_000220",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000055.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "156",
+      "prediction": "144\n</think>"
+    },
+    {
+      "id": "vqa_000221",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000056.png",
+      "question": "Which step comes first?",
+      "gold": "DELTA",
+      "prediction": "DELTA\n</think>\n\nDELTA"
+    },
+    {
+      "id": "vqa_000222",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000056.png",
+      "question": "Which step comes immediately after PEBBLE?",
+      "gold": "IVORY",
+      "prediction": "PEBBLE\n</think>"
+    },
+    {
+      "id": "vqa_000223",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000056.png",
+      "question": "What score is assigned to DELTA?",
+      "gold": "56",
+      "prediction": "56\n</think>"
+    },
+    {
+      "id": "vqa_000224",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000056.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "78",
+      "prediction": "58\n</think>"
+    },
+    {
+      "id": "vqa_000225",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000057.png",
+      "question": "Which step comes first?",
+      "gold": "BIRCH",
+      "prediction": "BIRCH\n</think>\n\nBIRCH"
+    },
+    {
+      "id": "vqa_000226",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000057.png",
+      "question": "Which step comes immediately after SOLAR?",
+      "gold": "TUNDRA",
+      "prediction": "TUNDRA\n</think>"
+    },
+    {
+      "id": "vqa_000227",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000057.png",
+      "question": "What score is assigned to ALDER?",
+      "gold": "33",
+      "prediction": "33\n</think>"
+    },
+    {
+      "id": "vqa_000228",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000057.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "90",
+      "prediction": "57 + 33 = 90\n</think>\n\n90"
+    },
+    {
+      "id": "vqa_000229",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000058.png",
+      "question": "Which step comes first?",
+      "gold": "KESTREL",
+      "prediction": "KESTREL\n</think>"
+    },
+    {
+      "id": "vqa_000230",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000058.png",
+      "question": "Which step comes immediately after NOVA?",
+      "gold": "YARROW",
+      "prediction": "Yarrow\n</think>"
+    },
+    {
+      "id": "vqa_000231",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000058.png",
+      "question": "What score is assigned to HARBOR?",
+      "gold": "66",
+      "prediction": "66\n</think>"
+    },
+    {
+      "id": "vqa_000232",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000058.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "92",
+      "prediction": "26 + 66 = 92\n</think>\n\n92"
+    },
+    {
+      "id": "vqa_000233",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000059.png",
+      "question": "Which step comes first?",
+      "gold": "TUNDRA",
+      "prediction": "Tundra\n</think>\n\nTundra"
+    },
+    {
+      "id": "vqa_000234",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000059.png",
+      "question": "Which step comes immediately after HARBOR?",
+      "gold": "VEGA",
+      "prediction": "VEGA\n</think>"
+    },
+    {
+      "id": "vqa_000235",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000059.png",
+      "question": "What score is assigned to HARBOR?",
+      "gold": "60",
+      "prediction": "60\n</think>"
+    },
+    {
+      "id": "vqa_000236",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000059.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "101",
+      "prediction": "19"
+    },
+    {
+      "id": "vqa_000237",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000060.png",
+      "question": "Which step comes first?",
+      "gold": "PEBBLE",
+      "prediction": "PEBBBLE\n</think>"
+    },
+    {
+      "id": "vqa_000238",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000060.png",
+      "question": "Which step comes immediately after MAPLE?",
+      "gold": "NOVA",
+      "prediction": "NOVA\n</think>"
+    },
+    {
+      "id": "vqa_000239",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000060.png",
+      "question": "What score is assigned to PEBBLE?",
+      "gold": "42",
+      "prediction": "42\n</think>"
+    },
+    {
+      "id": "vqa_000240",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000060.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "93",
+      "prediction": "42 + 51 = 93\n</think>\n\n93"
+    },
+    {
+      "id": "vqa_000241",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "question": "Which step comes first?",
+      "gold": "FALCON",
+      "prediction": "1. FALCON\n</think>"
+    },
+    {
+      "id": "vqa_000242",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "question": "Which step comes immediately after YARROW?",
+      "gold": "NOVA",
+      "prediction": "3. NOVA\n</think>"
+    },
+    {
+      "id": "vqa_000243",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "question": "What score is assigned to MAPLE?",
+      "gold": "56",
+      "prediction": "56\n</think>"
+    },
+    {
+      "id": "vqa_000244",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "83",
+      "prediction": "104\n</think>"
+    },
+    {
+      "id": "vqa_000245",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000062.png",
+      "question": "Which step comes first?",
+      "gold": "GARNET",
+      "prediction": "1. GARNET\n</think>"
+    },
+    {
+      "id": "vqa_000246",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000062.png",
+      "question": "Which step comes immediately after TUNDRA?",
+      "gold": "SOLAR",
+      "prediction": "3. SOLAR\n</think>"
+    },
+    {
+      "id": "vqa_000247",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000062.png",
+      "question": "What score is assigned to GARNET?",
+      "gold": "41",
+      "prediction": "41\n</think>"
+    },
+    {
+      "id": "vqa_000248",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000062.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "125",
+      "prediction": "41 + 84 = 125\n</think>\n\n125"
+    },
+    {
+      "id": "vqa_000249",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "question": "Which step comes first?",
+      "gold": "VEGA",
+      "prediction": "1. VEGA\n</think>"
+    },
+    {
+      "id": "vqa_000250",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "question": "Which step comes immediately after LUMEN?",
+      "gold": "QUARTZ",
+      "prediction": "3. QUARTZ\n</think>"
+    },
+    {
+      "id": "vqa_000251",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "question": "What score is assigned to LUMEN?",
+      "gold": "74",
+      "prediction": "74\n</think>"
+    },
+    {
+      "id": "vqa_000252",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "47",
+      "prediction": "28 + 19 = 47\n</think>\n\n47"
+    },
+    {
+      "id": "vqa_000253",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "question": "Which step comes first?",
+      "gold": "VEGA",
+      "prediction": "1. VEGA\n</think>"
+    },
+    {
+      "id": "vqa_000254",
+      "family": "flow",
+      "task_type": "sequence",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "question": "Which step comes immediately after DELTA?",
+      "gold": "GARNET",
+      "prediction": "3. GARNET\n</think>"
+    },
+    {
+      "id": "vqa_000255",
+      "family": "flow",
+      "task_type": "lookup",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "question": "What score is assigned to VEGA?",
+      "gold": "22",
+      "prediction": "22\n</think>"
+    },
+    {
+      "id": "vqa_000256",
+      "family": "flow",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "question": "What is the sum of the first and final scores?",
+      "gold": "75",
+      "prediction": "22 + 53 = 75\n</think>\n\n75"
+    }
+  ],
+  "stage2_qa": [
+    {
+      "id": "vqa_000068",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "question": "What is the absolute difference between DELTA ALPHA and PEBBLE GAMMA?",
+      "gold": "33",
+      "prediction": "61"
+    },
+    {
+      "id": "vqa_000080",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "question": "What is the absolute difference between NOVA BETA and EMBER GAMMA?",
+      "gold": "19",
+      "prediction": "12"
+    },
+    {
+      "id": "vqa_000087",
+      "family": "table",
+      "task_type": "maximum",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "question": "Which group has the highest value in column GAMMA?",
+      "gold": "EMBER",
+      "prediction": "CEDAR"
+    },
+    {
+      "id": "vqa_000090",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "question": "What is the total across all three columns for KESTREL?",
+      "gold": "136",
+      "prediction": "106"
+    },
+    {
+      "id": "vqa_000098",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "question": "What is the total across all three columns for RAVEN?",
+      "gold": "127",
+      "prediction": "107"
+    },
+    {
+      "id": "vqa_000108",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "question": "What is the absolute difference between ZEPHYR BETA and ALDER GAMMA?",
+      "gold": "4",
+      "prediction": "44"
+    },
+    {
+      "id": "vqa_000112",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "question": "What is the absolute difference between SOLAR BETA and WILLOW ALPHA?",
+      "gold": "4",
+      "prediction": "61"
+    },
+    {
+      "id": "vqa_000120",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "question": "What is the absolute difference between FALCON GAMMA and SOLAR ALPHA?",
+      "gold": "40",
+      "prediction": "44"
+    },
+    {
+      "id": "vqa_000126",
+      "family": "table",
+      "task_type": "arithmetic",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "question": "What is the total across all three columns for QUARTZ?",
+      "gold": "162",
+      "prediction": "152"
+    },
+    {
+      "id": "vqa_000128",
+      "family": "table",
+      "task_type": "difference",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "question": "What is the absolute difference between LUMEN ALPHA and KESTREL ALPHA?",
+      "gold": "2",
+      "prediction": "52"
+    }
+  ],
+  "baseline_caption": [
+    {
+      "id": "vcap_000001",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000001.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; RAVEN=83; KESTREL=46; SOLAR=77; UMBER=43",
+      "prediction": "The output summary shows the number of votes for each of the four candidates: Raven, Kestrel, Solar, and Umer. The votes are as follows: Raven received 83 votes, Kestrel received 46 votes, Solar received 77 votes, and Umer received 43 votes. The total number of votes is 249."
+    },
+    {
+      "id": "vcap_000002",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000002.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; HARBOR=29; KESTREL=54; UMBER=39; MAPLE=62",
+      "prediction": "- 29\n- 54\n- 39\n- 62\n- 100\n- 80\n- 60\n- 40\n- 20\n- 0\n- 10\n- 20\n- 30\n- 40\n- 50\n- 60\n- 70\n- 80\n- 90\n-"
+    },
+    {
+      "id": "vcap_000003",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000003.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; WILLOW=33; YARROW=37; XENON=88; LUMEN=79",
+      "prediction": "The 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019"
+    },
+    {
+      "id": "vcap_000004",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000004.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; BIRCH=73; ALDER=75; DELTA=89; EMBER=34",
+      "prediction": "The 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019"
+    },
+    {
+      "id": "vcap_000005",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000005.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; LUMEN=46; YARROW=84; NOVA=59; SOLAR=60",
+      "prediction": "The output summary shows the number of users for each of the four products: Lumen, Yarrow, Nova, and Solar. The data indicates that Lumen has the highest number of users at 46, followed by Yarrow with 84 users, Nova with 59 users, and Solar with 60 users. This information is presented in a bar chart format, with each product represented by a distinct color and its corresponding user count clearly labeled above the bar"
+    },
+    {
+      "id": "vcap_000006",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000006.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; HARBOR=38; WILLOW=42; PEBBLE=83; YARROW=29",
+      "prediction": "The 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019"
+    },
+    {
+      "id": "vcap_000007",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000007.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; YARROW=33; EMBER=48; FALCON=81; KESTREL=17",
+      "prediction": "The 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the American Hockey League (AHL).\nThe 2019"
+    },
+    {
+      "id": "vcap_000008",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000008.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; QUARTZ=90; NOVA=82; WILLOW=30; YARROW=78",
+      "prediction": "The 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the NHL since the league was founded in 1917.\nThe 2019-2020 season was the 10th season of the NHL since the league was founded in 1917.\nThe 2019-202"
+    },
+    {
+      "id": "vcap_000009",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000009.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; JUNIPER=62; BIRCH=59; HARBOR=49; VEGA=70",
+      "prediction": "The record for the most points scored in a single game is 100 points, which was scored by the 2016-17 season's champion, the New York Jets.\nThe record for the most points scored in a single game is 100 points, which was scored by the 2016-17 season's champion, the New York Jets.\nThe record for the most points scored in a single game is 1"
+    },
+    {
+      "id": "vcap_000010",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000010.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; CEDAR=87; TUNDRA=41; DELTA=14; GARNET=24",
+      "prediction": "The 2019-2020 season was the 10th season of the National Hockey League (NHL) and the 10th season of the NHL since the league was founded in 1917.\nThe 2019-2020 season was the 10th season of the NHL and the 10th season of the NHL since the league was founded in 1917."
+    },
+    {
+      "id": "vcap_000011",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000011.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; YARROW=37; UMBER=33; WILLOW=36; IVORY=72",
+      "prediction": "The output summary shows the number of people who voted for each party in the 2016 election. The data reveals that Yarrow received the most votes with 37, followed by UMBER with 33, WILLOW with 36, and IVORY with 72. This information is crucial for understanding the political landscape of the time."
+    },
+    {
+      "id": "vcap_000012",
+      "family": "chart",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000012.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; XENON=32; SOLAR=71; LUMEN=21; RAVEN=46",
+      "prediction": "Solar\nOutput:\n71\nLumen:\n21\nXenon:\n32\nRaven:\n46\nThe solar output is the highest, with 71 units. The lumen output is the lowest, with 21 units. The xenon output is in the middle, with 32 units. The raven output is the highest, with 46 units.\nThe solar output is the highest, with"
+    },
+    {
+      "id": "vcap_000013",
+      "family": "chart",
+      "layout": "variant",
+      "image": "data/images/validation/img_000013.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; UMBER=89; PEBBLE=90; LUMEN=34; YARROW=85",
+      "prediction": "The 2022-23 season was the 10th season of the 2022-23 season of the National Hockey League (NHL).\nThe 2022-23 season was the 10th season of the 2022-23 season of the National Hockey League (NHL).\nThe 2022-23 season was the 10th season of the"
+    },
+    {
+      "id": "vcap_000014",
+      "family": "chart",
+      "layout": "variant",
+      "image": "data/images/validation/img_000014.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; EMBER=47; PEBBLE=34; QUARTZ=18; YARROW=69",
+      "prediction": "The 2022-2023 season was the 10th season of the 2022-2023 season of the National Hockey League (NHL).\nThe 2022-2023 season was the 10th season of the 2022-2023 season of the National Hockey League (NHL).\nThe 2022-2023 season"
+    },
+    {
+      "id": "vcap_000015",
+      "family": "chart",
+      "layout": "variant",
+      "image": "data/images/validation/img_000015.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; KESTREL=21; QUARTZ=55; UMBER=48; WILLOW=81",
+      "prediction": "The following are the results of the survey conducted by the University of Michigan.\nThe survey was conducted in the fall of 2018.\nThe survey was conducted by the University of Michigan.\nThe survey was conducted by the University of Michigan.\nThe survey was conducted by the University of Michigan.\nThe survey was conducted by the University of Michigan.\nThe survey was conducted by the University of Michigan.\nThe survey was conducted by the University of Michigan."
+    },
+    {
+      "id": "vcap_000016",
+      "family": "chart",
+      "layout": "variant",
+      "image": "data/images/validation/img_000016.png",
+      "f1": 0.0,
+      "gold": "TYPE=BAR; CEDAR=79; ONYX=56; IVORY=17; TUNDRA=42",
+      "prediction": "The 2022-23 season was the 10th season of the NHL since the league was founded in 1917.\nThe 2022-23 season was the 10th season of the NHL since the league was founded in 1917.\nThe 2022-23 season was the 10th season of the NHL since the league was founded in 191"
+    },
+    {
+      "id": "vcap_000017",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; SOLAR_ALPHA=78; SOLAR_BETA=20; SOLAR_GAMMA=77; TUNDRA_ALPHA=89; TUNDRA_BETA=69; TUNDRA_GAMMA=25; PEBBLE_ALPHA=81; PEBBLE_BETA=50; PEBBLE_GAMMA=20; DELTA_ALPHA=53; DELTA_BETA=71; DELTA_GAMMA=59",
+      "prediction": "The following table shows the results of a study on the relationship between the number of hours spent studying and the number of hours spent sleeping.\n| Hours spent studying | Hours spent sleeping |\n| --- | --- |\n| 0 | 10 |\n| 1 | 15 |\n| 2 | 20 |\n| 3 | 25 |\n| 4 | 30 |\n| 5 | 35"
+    },
+    {
+      "id": "vcap_000018",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000018.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; CEDAR_ALPHA=62; CEDAR_BETA=74; CEDAR_GAMMA=48; VEGA_ALPHA=13; VEGA_BETA=51; VEGA_GAMMA=73; ALDER_ALPHA=33; ALDER_BETA=41; ALDER_GAMMA=24; HARBOR_ALPHA=12; HARBOR_BETA=57; HARBOR_GAMMA=89",
+      "prediction": "The following table shows the results of a study on the effects of different types of exercise on the levels of cortisol, a hormone that is released in response to stress.\nThe table shows the results of a study on the effects of different types of exercise on the levels of cortisol, a hormone that is released in response to stress.\nThe table shows the results of a study on the effects of different types of exercise on the levels of cortisol, a hormone that is released in response"
+    },
+    {
+      "id": "vcap_000019",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000019.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; YARROW_ALPHA=89; YARROW_BETA=78; YARROW_GAMMA=30; ONYX_ALPHA=56; ONYX_BETA=64; ONYX_GAMMA=52; LUMEN_ALPHA=24; LUMEN_BETA=17; LUMEN_GAMMA=86; NOVA_ALPHA=20; NOVA_BETA=20; NOVA_GAMMA=66",
+      "prediction": "The following table shows the results of the measurement matrix for the four groups.\n| | ALPHA | BETA | GAMMA |\n| --- | --- | --- | --- |\n| Yarrow | 89 | 78 | 30 |\n| Onyx | 56 | 64 | 52 |\n| Lumen | 24 | 17 | 86 |\n| Nova | 20 |"
+    },
+    {
+      "id": "vcap_000020",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; GARNET_ALPHA=66; GARNET_BETA=58; GARNET_GAMMA=24; EMBER_ALPHA=57; EMBER_BETA=72; EMBER_GAMMA=41; NOVA_ALPHA=13; NOVA_BETA=60; NOVA_GAMMA=77; YARROW_ALPHA=88; YARROW_BETA=56; YARROW_GAMMA=42",
+      "prediction": "The following table shows the results of a study on the relationship between the number of hours spent studying and the number of hours spent sleeping.\n| | Hours Studying | Hours Sleeping |\n| --- | --- | --- |\n| GARNET | 10 | 12 |\n| EMER | 12 | 10 |\n| NOVA | 15 | 14 |\n| YARROW | 18 |"
+    },
+    {
+      "id": "vcap_000021",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000021.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; VEGA_ALPHA=48; VEGA_BETA=71; VEGA_GAMMA=42; FALCON_ALPHA=24; FALCON_BETA=20; FALCON_GAMMA=72; NOVA_ALPHA=86; NOVA_BETA=56; NOVA_GAMMA=78; MAPLE_ALPHA=26; MAPLE_BETA=30; MAPLE_GAMMA=58",
+      "prediction": "The following table shows the results of the measurement matrix.\n| | Alpha | Beta | Gamma |\n| --- | --- | --- | --- |\n| Vega | 48 | 71 | 42 |\n| Falcon | 24 | 20 | 72 |\n| Nova | 86 | 56 | 78 |\n| Maple | 26 | 30 | 58 |\nThe"
+    },
+    {
+      "id": "vcap_000022",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; EMBER_ALPHA=81; EMBER_BETA=44; EMBER_GAMMA=88; SOLAR_ALPHA=43; SOLAR_BETA=75; SOLAR_GAMMA=17; XENON_ALPHA=11; XENON_BETA=43; XENON_GAMMA=12; CEDAR_ALPHA=50; CEDAR_BETA=56; CEDAR_GAMMA=85",
+      "prediction": "The following table shows the results of a study on the relationship between the number of hours spent studying and the number of hours spent sleeping.\n| Hours spent studying | Hours spent sleeping |\n| --- | --- |\n| 0 | 10 |\n| 1 | 12 |\n| 2 | 14 |\n| 3 | 16 |\n| 4 | 18 |\n| 5 | 20"
+    },
+    {
+      "id": "vcap_000023",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; RAVEN_ALPHA=62; RAVEN_BETA=52; RAVEN_GAMMA=12; KESTREL_ALPHA=41; KESTREL_BETA=48; KESTREL_GAMMA=47; FALCON_ALPHA=39; FALCON_BETA=18; FALCON_GAMMA=69; ZEPHYR_ALPHA=25; ZEPHYR_BETA=60; ZEPHYR_GAMMA=17",
+      "prediction": "The following table shows the results of the measurement matrix.\n| | Alpha | Beta | Gamma |\n| --- | --- | --- | --- |\n| Raven | 62 | 52 | 12 |\n| Kestrel | 41 | 48 | 47 |\n| Falcon | 39 | 18 | 69 |\n| Zephyr | 25 | 60 | 1"
+    },
+    {
+      "id": "vcap_000024",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000024.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; HARBOR_ALPHA=11; HARBOR_BETA=56; HARBOR_GAMMA=29; ONYX_ALPHA=16; ONYX_BETA=17; ONYX_GAMMA=80; ALDER_ALPHA=55; ALDER_BETA=54; ALDER_GAMMA=47; PEBBLE_ALPHA=84; PEBBLE_BETA=33; PEBBLE_GAMMA=84",
+      "prediction": "The following table shows the results of a study on the effects of different types of music on the performance of four different groups of people.\nGroup\nAlpha\nBeta\nGamma\nHARBOR\n11\n56\n29\nONYX\n16\n17\n80\nALDER\n55\n54\n47\nPEBBLE\n84\n33\n84\nThe table shows the results of a study on the"
+    },
+    {
+      "id": "vcap_000025",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; ZEPHYR_ALPHA=12; ZEPHYR_BETA=32; ZEPHYR_GAMMA=16; RAVEN_ALPHA=44; RAVEN_BETA=24; RAVEN_GAMMA=59; EMBER_ALPHA=45; EMBER_BETA=23; EMBER_GAMMA=77; FALCON_ALPHA=14; FALCON_BETA=13; FALCON_GAMMA=89",
+      "prediction": "The following table shows the results of a study on the effects of different types of exercise on the immune system of mice.\nThe table shows the results of a study on the effects of different types of exercise on the immune system of mice.\nThe table shows the results of a study on the effects of different types of exercise on the immune system of mice.\nThe table shows the results of a study on the effects of different types of exercise on the immune system of mice."
+    },
+    {
+      "id": "vcap_000026",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; HARBOR_ALPHA=40; HARBOR_BETA=38; HARBOR_GAMMA=88; KESTREL_ALPHA=17; KESTREL_BETA=36; KESTREL_GAMMA=26; ONYX_ALPHA=11; ONYX_BETA=70; ONYX_GAMMA=87; GARNET_ALPHA=29; GARNET_BETA=25; GARNET_GAMMA=59",
+      "prediction": "The following table shows the results of the measurement matrix.\n| | ALPHA | BETA | GAMMA |\n| --- | --- | --- | --- |\n| HARBOUR | 40 | 38 | 88 |\n| KESTREL | 17 | 36 | 26 |\n| ONYX | 11 | 70 | 87 |\n| GARNET | 29 |"
+    },
+    {
+      "id": "vcap_000027",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; FALCON_ALPHA=26; FALCON_BETA=84; FALCON_GAMMA=57; VEGA_ALPHA=47; VEGA_BETA=79; VEGA_GAMMA=71; ALDER_ALPHA=22; ALDER_BETA=19; ALDER_GAMMA=81; ZEPHYR_ALPHA=83; ZEPHYR_BETA=77; ZEPHYR_GAMMA=38",
+      "prediction": "The following table shows the results of the measurement matrix for the four groups.\n| | Alpha | Beta | Gamma |\n| --- | --- | --- | --- |\n| Falcon | 26 | 84 | 57 |\n| Vega | 47 | 79 | 71 |\n| Alder | 22 | 19 | 81 |\n| Zephyr | 83 | 77"
+    },
+    {
+      "id": "vcap_000028",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; SOLAR_ALPHA=82; SOLAR_BETA=17; SOLAR_GAMMA=22; WILLOW_ALPHA=21; WILLOW_BETA=78; WILLOW_GAMMA=12; LUMEN_ALPHA=65; LUMEN_BETA=24; LUMEN_GAMMA=49; FALCON_ALPHA=83; FALCON_BETA=21; FALCON_GAMMA=34",
+      "prediction": "The following table shows the results of a study on the effects of different types of light on the growth of plants.\n| | | | |\n| --- | --- | --- | --- |\n| Group | Alpha | Beta | Gamma |\n| Solar | 82 | 17 | 22 |\n| Willow | 21 | 78 | 12 |\n| Lumen | 65 | 24 | 4"
+    },
+    {
+      "id": "vcap_000029",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; EMBER_ALPHA=19; EMBER_BETA=54; EMBER_GAMMA=50; IVORY_ALPHA=67; IVORY_BETA=57; IVORY_GAMMA=59; ONYX_ALPHA=41; ONYX_BETA=48; ONYX_GAMMA=13; QUARTZ_ALPHA=87; QUARTZ_BETA=47; QUARTZ_GAMMA=68",
+      "prediction": "The following table shows the results of a study on the relationship between the number of hours spent studying and the number of hours spent sleeping.\n| | Hours Spent Studying | Hours Spent Sleeping |\n| --- | --- | --- |\n| Number of Hours Spent Studying | 0 | 1 |\n| Hours Spent Sleeping | 0 | 1 |\n| Hours Spent Studying | 1 | 2 |\n| Hours Sp"
+    },
+    {
+      "id": "vcap_000030",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; ALDER_ALPHA=81; ALDER_BETA=19; ALDER_GAMMA=40; SOLAR_ALPHA=62; SOLAR_BETA=61; SOLAR_GAMMA=27; FALCON_ALPHA=14; FALCON_BETA=82; FALCON_GAMMA=22; TUNDRA_ALPHA=71; TUNDRA_BETA=46; TUNDRA_GAMMA=76",
+      "prediction": "The following table shows the results of a study on the relationship between the number of hours of sleep and the number of hours of study.\n| | | | | |\n| --- | --- | --- | --- | --- |\n| | Hours of study | Hours of sleep | | |\n| | 10 | 15 | 20 | 25 |\n| ALDER | 10 | 15 | 20 |"
+    },
+    {
+      "id": "vcap_000031",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000031.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; WILLOW_ALPHA=13; WILLOW_BETA=52; WILLOW_GAMMA=57; YARROW_ALPHA=59; YARROW_BETA=78; YARROW_GAMMA=20; ONYX_ALPHA=45; ONYX_BETA=51; ONYX_GAMMA=83; GARNET_ALPHA=29; GARNET_BETA=17; GARNET_GAMMA=78",
+      "prediction": "The following table shows the results of a study on the effect of different types of exercise on the blood pressure of 40 healthy people.\n| | | | | |\n| --- | --- | --- | --- | --- |\n| Group | Alpha | Beta | Gamma | Total |\n| Willow | 13 | 52 | 57 | 122 |\n| Yarrow | 59 | 78 | 20"
+    },
+    {
+      "id": "vcap_000032",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "f1": 0.0,
+      "gold": "TYPE=TABLE; QUARTZ_ALPHA=26; QUARTZ_BETA=79; QUARTZ_GAMMA=57; LUMEN_ALPHA=87; LUMEN_BETA=25; LUMEN_GAMMA=62; ZEPHYR_ALPHA=34; ZEPHYR_BETA=47; ZEPHYR_GAMMA=36; KESTREL_ALPHA=85; KESTREL_BETA=37; KESTREL_GAMMA=80",
+      "prediction": "The following table shows the results of a study on the relationship between the number of hours spent studying and the number of hours spent sleeping.\n| | Hours Spent Studying | Hours Spent Sleeping |\n| --- | --- | --- |\n| QUARTZ | 26 | 79 |\n| LUMEN | 87 | 25 |\n| ZEPHYR | 34 | 47 |\n| KEST"
+    },
+    {
+      "id": "vcap_000033",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000033.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=SA-722; REGION=NORTH; PRIORITY=MEDIUM; COUNT=37; STATUS=OPEN; OWNER=ALDER",
+      "prediction": "SA-722\nRegion:\nNorth\nPriority:\nMedium\nCount:\n37\nStatus:\nOpen\nOwner:\nAlder"
+    },
+    {
+      "id": "vcap_000034",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000034.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=KG-130; REGION=SOUTH; PRIORITY=LOW; COUNT=54; STATUS=CLOSED; OWNER=GARNET",
+      "prediction": "KG-130\nRegion:\nSouth\nPriority:\nLow\nCount:\n54\nStatus:\nClosed\nOwner:\nGarnet"
+    },
+    {
+      "id": "vcap_000035",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000035.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=KC-462; REGION=NORTH; PRIORITY=LOW; COUNT=82; STATUS=OPEN; OWNER=ONYX",
+      "prediction": "KC-462\nRegion:\nNorth\nPriority:\nLow\nCount:\n82\nStatus:\nOpen\nOwner:\nONYX\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record."
+    },
+    {
+      "id": "vcap_000036",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000036.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=RD-295; REGION=NORTH; PRIORITY=MEDIUM; COUNT=84; STATUS=OPEN; OWNER=ZEPHYR",
+      "prediction": "RD-295\nRegion:\nNorth\nPriority:\nMedium\nCount:\n84\nStatus:\nOpen\nOwner:\nZephyr\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record"
+    },
+    {
+      "id": "vcap_000037",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000037.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=PC-350; REGION=WEST; PRIORITY=MEDIUM; COUNT=32; STATUS=CLOSED; OWNER=LUMEN",
+      "prediction": "PC-350\nRegion:\nWest\nPriority:\nMedium\nCount:\n32\nStatus:\nClosed\nOwner:\nLumen"
+    },
+    {
+      "id": "vcap_000038",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000038.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=XG-554; REGION=NORTH; PRIORITY=HIGH; COUNT=33; STATUS=CLOSED; OWNER=WILLOW",
+      "prediction": "XG-554\nRegion:\nNorth\nPriority:\nHigh\nCount:\n33\nStatus:\nClosed\nOwner:\nWillow"
+    },
+    {
+      "id": "vcap_000039",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000039.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=XK-160; REGION=SOUTH; PRIORITY=MEDIUM; COUNT=43; STATUS=REVIEW; OWNER=CEDAR",
+      "prediction": "Code:\nXX-160\nRegion:\nSouth\nPriority:\nMedium\nCount:\n43\nStatus:\nReview\nOwner:\nCedar\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a synthetic record.\nThis record is a"
+    },
+    {
+      "id": "vcap_000040",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000040.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=NG-312; REGION=SOUTH; PRIORITY=HIGH; COUNT=86; STATUS=REVIEW; OWNER=GARNET",
+      "prediction": "Synthetic Record\nCode:\nNG-312\nRegion:\nSouth\nPriority:\nHigh\nCount:\n86\nStatus:\nReview\nOwner:\nGarnet"
+    },
+    {
+      "id": "vcap_000041",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000041.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=NC-528; REGION=SOUTH; PRIORITY=MEDIUM; COUNT=20; STATUS=CLOSED; OWNER=LUMEN",
+      "prediction": "NC-528\nRegion:\nSouth\nPriority:\nMedium\nCount:\n20\nStatus:\nClosed\nOwner:\nLumen"
+    },
+    {
+      "id": "vcap_000042",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000042.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=NB-693; REGION=WEST; PRIORITY=LOW; COUNT=86; STATUS=CLOSED; OWNER=RAVEN",
+      "prediction": "NB-693\nRegion:\nWEST\nPriority:\nLOW\nCount:\n86\nStatus:\nCLOSED\nOwner:\nRAVEN"
+    },
+    {
+      "id": "vcap_000043",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000043.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=PK-194; REGION=NORTH; PRIORITY=MEDIUM; COUNT=66; STATUS=OPEN; OWNER=NOVA",
+      "prediction": "PK-194\nRegion:\nNorth\nPriority:\nMedium\nCount:\n66\nStatus:\nOpen\nOwner:\nNova"
+    },
+    {
+      "id": "vcap_000044",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000044.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=WK-979; REGION=SOUTH; PRIORITY=MEDIUM; COUNT=93; STATUS=REVIEW; OWNER=VEGA",
+      "prediction": "Wk-979\nRegion:\nSouth\nPriority:\nMedium\nCount:\n93\nStatus:\nReview\nOwner:\nVega"
+    },
+    {
+      "id": "vcap_000045",
+      "family": "form",
+      "layout": "variant",
+      "image": "data/images/validation/img_000045.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=KB-848; REGION=EAST; PRIORITY=HIGH; COUNT=35; STATUS=CLOSED; OWNER=GARNET",
+      "prediction": "KB-848\nRegion:\nEast\nPriority:\nHigh\nStatus:\nClosed\nOwner:\nGarnet\nThe following is a list of all the records for the record KB-848.\nKB-848\nKB-848\nKB-848\nKB-848\nKB-848\nKB-848\nKB-848\nKB-848\nKB"
+    },
+    {
+      "id": "vcap_000046",
+      "family": "form",
+      "layout": "variant",
+      "image": "data/images/validation/img_000046.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=NJ-482; REGION=WEST; PRIORITY=HIGH; COUNT=43; STATUS=REVIEW; OWNER=ONYX",
+      "prediction": "100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "vcap_000047",
+      "family": "form",
+      "layout": "variant",
+      "image": "data/images/validation/img_000047.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=VC-557; REGION=SOUTH; PRIORITY=LOW; COUNT=30; STATUS=REVIEW; OWNER=IVORY",
+      "prediction": "VC-557\nRegion:\nSouth\nPriority:\nLow\nStatus:\nReview\nOwner:\nIvory\nThe following is a list of all the records for the record VC-557.\nRecord:\nVC-557\nRegion:\nSouth\nPriority:\nLow\nStatus:\nReview\nOwner:\nIvory\nRecord:\nVC-557\nRegion:\nSouth\nPriority:\nLow"
+    },
+    {
+      "id": "vcap_000048",
+      "family": "form",
+      "layout": "variant",
+      "image": "data/images/validation/img_000048.png",
+      "f1": 0.0,
+      "gold": "TYPE=FORM; CODE=WA-132; REGION=EAST; PRIORITY=HIGH; COUNT=30; STATUS=CLOSED; OWNER=MAPLE",
+      "prediction": "132\nCode:\nWA-132\nRegion:\nEAST\nPriority:\nHIGH\nStatus:\nCLOSED\nOwner:\nMAPLE"
+    },
+    {
+      "id": "vcap_000049",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000049.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=XENON; STEP2=ONYX; STEP3=RAVEN; STEP4=CEDAR; XENON=58; ONYX=17; RAVEN=89; CEDAR=49",
+      "prediction": "XENON: 58\nONyx: 17\nRaven: 89\nCedar: 49\nThe process flow is as follows:\nXENON: 58\nONyx: 17\nRaven: 89\nCedar: 49\nThe process flow is as follows:\nXENON: 58\nONyx: 17\nRaven: 89"
+    },
+    {
+      "id": "vcap_000050",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000050.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=IVORY; STEP2=LUMEN; STEP3=KESTREL; STEP4=EMBER; IVORY=66; LUMEN=38; KESTREL=11; EMBER=49",
+      "prediction": "The process flow is as follows:\n1. Ivory\n2. Lumen\n3. Kestrel\n4. Ember\nThe process flow is as follows:\n1. Ivory\n2. Lumen\n3. Kestrel\n4. Ember\nThe process flow is as follows:\n1. Ivory\n2. Lumen\n3. Kestrel\n4. Ember\nThe process flow is as follows:\n1. Ivory\n2. L"
+    },
+    {
+      "id": "vcap_000051",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000051.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=ONYX; STEP2=DELTA; STEP3=QUARTZ; STEP4=IVORY; ONYX=86; DELTA=48; QUARTZ=55; IVORY=27",
+      "prediction": "Onyx: 86\nDelta: 48\nQuartz: 55\nIvory: 27\nThe process flow is as follows:\nOnyx: 86\nDelta: 48\nQuartz: 55\nIvory: 27\nThe process flow is as follows:\nOnyx: 86\nDelta: 48\nQuartz: 55\nIvory:"
+    },
+    {
+      "id": "vcap_000052",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000052.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=KESTREL; STEP2=XENON; STEP3=ALDER; STEP4=SOLAR; KESTREL=34; XENON=83; ALDER=39; SOLAR=89",
+      "prediction": "1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\n17.\n18.\n19.\n20.\n21.\n22.\n23.\n24.\n25.\n26.\n2"
+    },
+    {
+      "id": "vcap_000053",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000053.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=IVORY; STEP2=ALDER; STEP3=LUMEN; STEP4=MAPLE; IVORY=51; ALDER=66; LUMEN=79; MAPLE=37",
+      "prediction": "The following is a record of the process flow of the game.\nThe game is played by two players, each with a score of 51.\nThe first player, Ivory, starts the game with a score of 51.\nThe second player, Alder, starts the game with a score of 66.\nThe game proceeds as follows:\nAlder scores 79 points, bringing his total to 145.\nThe game"
+    },
+    {
+      "id": "vcap_000054",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000054.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=IVORY; STEP2=KESTREL; STEP3=QUARTZ; STEP4=NOVA; IVORY=25; KESTREL=22; QUARTZ=58; NOVA=32",
+      "prediction": "The process flow is as follows:\nIVORY: Score 25\nKESTREL: Score 22\nQUARTZ: Score 58\nNOVA: Score 32\nThe process flow is as follows:\nIVORY: Score 25\nKESTREL: Score 22\nQUARTZ: Score 58\nNOVA: Score 32\nThe process flow is as follows:\nIVORY: Score"
+    },
+    {
+      "id": "vcap_000055",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000055.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=NOVA; STEP2=TUNDRA; STEP3=EMBER; STEP4=UMBER; NOVA=88; TUNDRA=67; EMBER=15; UMBER=68",
+      "prediction": "The process flow is as follows:\nNOVA: Score 88\nTundra: Score 67\nEmber: Score 15\nUmber: Score 68\nThe process flow is as follows:\nNOVA: Score 88\nTundra: Score 67\nEmber: Score 15\nUmber: Score 68"
+    },
+    {
+      "id": "vcap_000056",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000056.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=DELTA; STEP2=PEBBLE; STEP3=IVORY; STEP4=VEGA; DELTA=56; PEBBLE=26; IVORY=35; VEGA=22",
+      "prediction": "Delta: 56\nPebble: 26\nIvory: 35\nVega: 22\nThe process flow is as follows:\nDelta: 56\nPebble: 26\nIvory: 35\nVega: 22\nThe process flow is as follows:\nDelta: 56\nPebble: 26\nIvory: 35"
+    },
+    {
+      "id": "vcap_000057",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000057.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=BIRCH; STEP2=SOLAR; STEP3=TUNDRA; STEP4=ALDER; BIRCH=57; SOLAR=68; TUNDRA=43; ALDER=33",
+      "prediction": "The following is a record of the process flow of the game.\nThe process flow of the game is as follows:\nThe process flow of the game is as follows:\nThe process flow of the game is as follows:\nThe process flow of the game is as follows:\nThe process flow of the game is as follows:\nThe process flow of the game is as follows:\nThe process flow of the game is as follows:\nThe process flow of the"
+    },
+    {
+      "id": "vcap_000058",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000058.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=KESTREL; STEP2=NOVA; STEP3=YARROW; STEP4=HARBOR; KESTREL=26; NOVA=78; YARROW=37; HARBOR=66",
+      "prediction": "1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\n17.\n18.\n19.\n20.\n21.\n22.\n23.\n24.\n25.\n26.\n2"
+    },
+    {
+      "id": "vcap_000059",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000059.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=TUNDRA; STEP2=HARBOR; STEP3=VEGA; STEP4=UMBER; TUNDRA=13; HARBOR=60; VEGA=45; UMBER=88",
+      "prediction": "1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\n17.\n18.\n19.\n20.\n21.\n22.\n23.\n24.\n25.\n26.\n2"
+    },
+    {
+      "id": "vcap_000060",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000060.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=PEBBLE; STEP2=MAPLE; STEP3=NOVA; STEP4=CEDAR; PEBBLE=42; MAPLE=68; NOVA=82; CEDAR=51",
+      "prediction": "The following is a record of the results of the 2019-2020 season of the National Hockey League.\n==Standings==\nTeam \tGP\tW \tL \tT \tGF \tGA \tPts\nNew York Rangers \t48\t36\t10\t2 \t216\t125\t74\nBoston Bruins \t48\t32\t13\t3"
+    },
+    {
+      "id": "vcap_000061",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=FALCON; STEP2=YARROW; STEP3=NOVA; STEP4=MAPLE; FALCON=27; YARROW=80; NOVA=46; MAPLE=56",
+      "prediction": "The process flow of the data pipeline is as follows:\n1. The data is first loaded into the FALCON model.\n2. The data is then processed by the YARROW model.\n3. The data is finally processed by the NOVA model.\n4. The data is finally processed by the MAPLE model.\nThe process flow of the data pipeline is as follows:\n1. The data is first loaded into the FALCON model."
+    },
+    {
+      "id": "vcap_000062",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000062.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=GARNET; STEP2=TUNDRA; STEP3=SOLAR; STEP4=ONYX; GARNET=41; TUNDRA=17; SOLAR=61; ONYX=84",
+      "prediction": "The process flow is as follows:\n1. Garnet: 41\n2. Tundra: 17\n3. Solar: 61\n4. Onyx: 84\nThe process flow is as follows:\n1. Garnet: 41\n2. Tundra: 17\n3. Solar: 61\n4. Onyx: 84\nThe process flow is as follows:\n1."
+    },
+    {
+      "id": "vcap_000063",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=VEGA; STEP2=LUMEN; STEP3=QUARTZ; STEP4=YARROW; VEGA=28; LUMEN=74; QUARTZ=61; YARROW=19",
+      "prediction": "The process flow is as follows:\n1. Vega\n2. Lumen\n3. Quartz\n4. Yarrow\nThe process flow is as follows:\n1. Vega\n2. Lumen\n3. Quartz\n4. Yarrow\nThe process flow is as follows:\n1. Vega\n2. Lumen\n3. Quartz\n4. Yarrow\nThe process flow is as follows:\n1. Vega\n2. Lumen\n3"
+    },
+    {
+      "id": "vcap_000064",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "f1": 0.0,
+      "gold": "TYPE=FLOW; STEP1=VEGA; STEP2=DELTA; STEP3=GARNET; STEP4=WILLOW; VEGA=22; DELTA=82; GARNET=40; WILLOW=53",
+      "prediction": "The process flow is as follows:\n1. Vega: 22\n2. Delta: 82\n3. Garnet: 40\n4. Willow: 53\nThe process flow is as follows:\n1. Vega: 22\n2. Delta: 82\n3. Garnet: 40\n4. Willow: 53\nThe process flow is as follows:\n1. Vega: 2"
+    }
+  ],
+  "stage1_caption": [
+    {
+      "id": "vcap_000017",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; SOLAR_ALPHA=78; SOLAR_BETA=20; SOLAR_GAMMA=77; TUNDRA_ALPHA=89; TUNDRA_BETA=69; TUNDRA_GAMMA=25; PEBBLE_ALPHA=81; PEBBLE_BETA=50; PEBBLE_GAMMA=20; DELTA_ALPHA=53; DELTA_BETA=71; DELTA_GAMMA=59",
+      "prediction": "TYPE=TABLE; SOLAR_ALPHA=78; SOLAR_BETA=20; SOLAR_GAMMA=77; TUNDRA_ALPHA=89; TUNDRA_BETA=69; TUNDRA_GAMMA=25; PEBBLE_ALPHA=81; PEBBLE_BETA=50; PEBBLE_GAMMA=20; DELTA_ALPHA=53; DELTA_BETA=71"
+    },
+    {
+      "id": "vcap_000018",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000018.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; CEDAR_ALPHA=62; CEDAR_BETA=74; CEDAR_GAMMA=48; VEGA_ALPHA=13; VEGA_BETA=51; VEGA_GAMMA=73; ALDER_ALPHA=33; ALDER_BETA=41; ALDER_GAMMA=24; HARBOR_ALPHA=12; HARBOR_BETA=57; HARBOR_GAMMA=89",
+      "prediction": "TYPE=TABLE; CEDAR_ALPHA=62; CEDAR_BETA=74; CEDAR_GAMMA=48; VEGA_ALPHA=13; VEGA_BETA=51; VEGA_GAMMA=73; ALDER_ALPHA=33; ALDER_BETA=41; ALDER_GAMMA=24; HARBOR_ALPHA=12; HARBOR_BETA=57; HARBOR"
+    },
+    {
+      "id": "vcap_000019",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000019.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; YARROW_ALPHA=89; YARROW_BETA=78; YARROW_GAMMA=30; ONYX_ALPHA=56; ONYX_BETA=64; ONYX_GAMMA=52; LUMEN_ALPHA=24; LUMEN_BETA=17; LUMEN_GAMMA=86; NOVA_ALPHA=20; NOVA_BETA=20; NOVA_GAMMA=66",
+      "prediction": "TYPE=TABLE; YARROW_ALPHA=89; YARROW_BETA=78; YARROW_GAMMA=30; ONYX_ALPHA=56; ONYX_BETA=64; ONYX_GAMMA=52; LUMEN_ALPHA=24; LUMEN_BETA=17; LUMEN_GAMMA=86; NOVA_ALPHA=20; NOVA_BETA"
+    },
+    {
+      "id": "vcap_000020",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; GARNET_ALPHA=66; GARNET_BETA=58; GARNET_GAMMA=24; EMBER_ALPHA=57; EMBER_BETA=72; EMBER_GAMMA=41; NOVA_ALPHA=13; NOVA_BETA=60; NOVA_GAMMA=77; YARROW_ALPHA=88; YARROW_BETA=56; YARROW_GAMMA=42",
+      "prediction": "TYPE=TABLE; GARNET_ALPHA=66; GARNET_BETA=58; GARNET_GAMMA=24; EMBER_ALPHA=57; EMBER_BETA=72; EMBER_GAMMA=41; NOVA_ALPHA=13; NOVA_BETA=60; NOVA_GAMMA=77; YARROW_ALPHA=88; YARROW_BETA=56;"
+    },
+    {
+      "id": "vcap_000021",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000021.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; VEGA_ALPHA=48; VEGA_BETA=71; VEGA_GAMMA=42; FALCON_ALPHA=24; FALCON_BETA=20; FALCON_GAMMA=72; NOVA_ALPHA=86; NOVA_BETA=56; NOVA_GAMMA=78; MAPLE_ALPHA=26; MAPLE_BETA=30; MAPLE_GAMMA=58",
+      "prediction": "TYPE=TABLE; VEGA_ALPHA=48; VEGA_BETA=71; VEGA_GAMMA=42; FALCON_ALPHA=24; FALCON_BETA=20; FALCON_GAMMA=72; NOVA_ALPHA=86; NOVA_BETA=56; NOVA_GAMMA=78; MAPLE_ALPHA=26; MAPLE_BETA=30; MAPLE"
+    },
+    {
+      "id": "vcap_000022",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; EMBER_ALPHA=81; EMBER_BETA=44; EMBER_GAMMA=88; SOLAR_ALPHA=43; SOLAR_BETA=75; SOLAR_GAMMA=17; XENON_ALPHA=11; XENON_BETA=43; XENON_GAMMA=12; CEDAR_ALPHA=50; CEDAR_BETA=56; CEDAR_GAMMA=85",
+      "prediction": "TYPE=TABLE; EMBER_ALPHA=81; EMBER_BETA=44; EMBER_GAMMA=88; SOLAR_ALPHA=43; SOLAR_BETA=75; SOLAR_GAMMA=17; XENON_ALPHA=11; XENON_BETA=43; XENON_GAMMA=12; CEDAR_ALPHA=50; CEDAR_BETA=56; CEDAR"
+    },
+    {
+      "id": "vcap_000023",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; RAVEN_ALPHA=62; RAVEN_BETA=52; RAVEN_GAMMA=12; KESTREL_ALPHA=41; KESTREL_BETA=48; KESTREL_GAMMA=47; FALCON_ALPHA=39; FALCON_BETA=18; FALCON_GAMMA=69; ZEPHYR_ALPHA=25; ZEPHYR_BETA=60; ZEPHYR_GAMMA=17",
+      "prediction": "TYPE=TABLE; RAVEN_ALPHA=62; RAVEN_BETA=52; RAVEN_GAMMA=12; KESTREL_ALPHA=41; KESTREL_BETA=48; KESTREL_GAMMA=47; FALCON_ALPHA=39; FALCON_BETA=18; FALCON_GAMMA=69; ZEPHYR_ALPHA=25; ZEP"
+    },
+    {
+      "id": "vcap_000024",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000024.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; HARBOR_ALPHA=11; HARBOR_BETA=56; HARBOR_GAMMA=29; ONYX_ALPHA=16; ONYX_BETA=17; ONYX_GAMMA=80; ALDER_ALPHA=55; ALDER_BETA=54; ALDER_GAMMA=47; PEBBLE_ALPHA=84; PEBBLE_BETA=33; PEBBLE_GAMMA=84",
+      "prediction": "TYPE=TABLE; HARBOR_ALPHA=11; HARBOR_BETA=56; HARBOR_GAMMA=29; ONYX_ALPHA=16; ONYX_BETA=17; ONYX_GAMMA=80; ALDER_ALPHA=55; ALDER_BETA=54; ALDER_GAMMA=47; PEBBLE_ALPHA=84; PEBBLE_BETA="
+    },
+    {
+      "id": "vcap_000025",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; ZEPHYR_ALPHA=12; ZEPHYR_BETA=32; ZEPHYR_GAMMA=16; RAVEN_ALPHA=44; RAVEN_BETA=24; RAVEN_GAMMA=59; EMBER_ALPHA=45; EMBER_BETA=23; EMBER_GAMMA=77; FALCON_ALPHA=14; FALCON_BETA=13; FALCON_GAMMA=89",
+      "prediction": "TYPE=TABLE; ZEPHYR_ALPHA=12; ZEPHYR_BETA=32; ZEPHYR_GAMMA=16; RAVEN_ALPHA=44; RAVEN_BETA=24; RAVEN_GAMMA=59; EMBER_ALPHA=45; EMBER_BETA=23; EMBER_GAMMA=77; FALCON_ALPHA=14; FALCON"
+    },
+    {
+      "id": "vcap_000026",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; HARBOR_ALPHA=40; HARBOR_BETA=38; HARBOR_GAMMA=88; KESTREL_ALPHA=17; KESTREL_BETA=36; KESTREL_GAMMA=26; ONYX_ALPHA=11; ONYX_BETA=70; ONYX_GAMMA=87; GARNET_ALPHA=29; GARNET_BETA=25; GARNET_GAMMA=59",
+      "prediction": "TYPE=TABLE; HARBOR_ALPHA=40; HARBOR_BETA=38; HARBOR_GAMMA=88; KESTREL_ALPHA=17; KESTREL_BETA=36; KESTREL_GAMMA=26; ONYX_ALPHA=11; ONYX_BETA=70; ONYX_GAMMA=87; GARNET_ALPHA=29; GARNET"
+    },
+    {
+      "id": "vcap_000027",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "f1": 0.88,
+      "gold": "TYPE=TABLE; FALCON_ALPHA=26; FALCON_BETA=84; FALCON_GAMMA=57; VEGA_ALPHA=47; VEGA_BETA=79; VEGA_GAMMA=71; ALDER_ALPHA=22; ALDER_BETA=19; ALDER_GAMMA=81; ZEPHYR_ALPHA=83; ZEPHYR_BETA=77; ZEPHYR_GAMMA=38",
+      "prediction": "TYPE=TABLE; FALCON_ALPHA=26; FALCON_BETA=84; FALCON_GAMMA=57; VEGA_ALPHA=47; VEGA_BETA=79; VEGA_GAMMA=71; ALDER_ALPHA=22; ALDER_BETA=19; ALDER_GAMMA=81; ZEPHYR_ALPHA=83; ZEPHYR_BETA=7"
+    },
+    {
+      "id": "vcap_000028",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; SOLAR_ALPHA=82; SOLAR_BETA=17; SOLAR_GAMMA=22; WILLOW_ALPHA=21; WILLOW_BETA=78; WILLOW_GAMMA=12; LUMEN_ALPHA=65; LUMEN_BETA=24; LUMEN_GAMMA=49; FALCON_ALPHA=83; FALCON_BETA=21; FALCON_GAMMA=34",
+      "prediction": "TYPE=TABLE; SOLAR_ALPHA=82; SOLAR_BETA=17; SOLAR_GAMMA=22; WILLOW_ALPHA=21; WILLOW_BETA=78; WILLOW_GAMMA=12; LUMEN_ALPHA=65; LUMEN_BETA=24; LUMEN_GAMMA=49; FALCON_ALPHA=83; FALCON_BETA="
+    },
+    {
+      "id": "vcap_000029",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; EMBER_ALPHA=19; EMBER_BETA=54; EMBER_GAMMA=50; IVORY_ALPHA=67; IVORY_BETA=57; IVORY_GAMMA=59; ONYX_ALPHA=41; ONYX_BETA=48; ONYX_GAMMA=13; QUARTZ_ALPHA=87; QUARTZ_BETA=47; QUARTZ_GAMMA=68",
+      "prediction": "TYPE=TABLE; EMBER_ALPHA=19; EMBER_BETA=54; EMBER_GAMMA=50; IVORY_ALPHA=67; IVORY_BETA=57; IVORY_GAMMA=59; ONYX_ALPHA=41; ONYX_BETA=48; ONYX_GAMMA=13; QUARTZ_ALPHA=87; QUARTZ_BETA=47;"
+    },
+    {
+      "id": "vcap_000030",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; ALDER_ALPHA=81; ALDER_BETA=19; ALDER_GAMMA=40; SOLAR_ALPHA=62; SOLAR_BETA=61; SOLAR_GAMMA=27; FALCON_ALPHA=14; FALCON_BETA=82; FALCON_GAMMA=22; TUNDRA_ALPHA=71; TUNDRA_BETA=46; TUNDRA_GAMMA=76",
+      "prediction": "TYPE=TABLE; ALDER_ALPHA=81; ALDER_BETA=19; ALDER_GAMMA=40; SOLAR_ALPHA=62; SOLAR_BETA=61; SOLAR_GAMMA=27; FALCON_ALPHA=14; FALCON_BETA=82; FALCON_GAMMA=22; TUNDRA_ALPHA=71; TUNDRA_BETA=46;"
+    },
+    {
+      "id": "vcap_000031",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000031.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; WILLOW_ALPHA=13; WILLOW_BETA=52; WILLOW_GAMMA=57; YARROW_ALPHA=59; YARROW_BETA=78; YARROW_GAMMA=20; ONYX_ALPHA=45; ONYX_BETA=51; ONYX_GAMMA=83; GARNET_ALPHA=29; GARNET_BETA=17; GARNET_GAMMA=78",
+      "prediction": "TYPE=TABLE; WILLOW_ALPHA=13; WILLOW_BETA=52; WILLOW_GAMMA=57; YARROW_ALPHA=59; YARROW_BETA=78; YARROW_GAMMA=20; ONYX_ALPHA=45; ONYX_BETA=51; ONYX_GAMMA=83; GARNET_ALPHA=29; GARNET"
+    },
+    {
+      "id": "vcap_000032",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; QUARTZ_ALPHA=26; QUARTZ_BETA=79; QUARTZ_GAMMA=57; LUMEN_ALPHA=87; LUMEN_BETA=25; LUMEN_GAMMA=62; ZEPHYR_ALPHA=34; ZEPHYR_BETA=47; ZEPHYR_GAMMA=36; KESTREL_ALPHA=85; KESTREL_BETA=37; KESTREL_GAMMA=80",
+      "prediction": "TYPE=TABLE; QUARTZ_ALPHA=26; QUARTZ_BETA=79; QUARTZ_GAMMA=57; LUMEN_ALPHA=87; LUMEN_BETA=25; LUMEN_GAMMA=62; ZEPHYR_ALPHA=34; ZEPHYR_BETA=47; ZEPHYR_GAMMA=36; KESTREL_ALPHA=85;"
+    },
+    {
+      "id": "vcap_000039",
+      "family": "form",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000039.png",
+      "f1": 0.8571,
+      "gold": "TYPE=FORM; CODE=XK-160; REGION=SOUTH; PRIORITY=MEDIUM; COUNT=43; STATUS=REVIEW; OWNER=CEDAR",
+      "prediction": "TYPE=FORM; CODE=XXK-160; REGION=SOUTH; PRIORITY=MEDIUM; COUNT=43; STATUS=REVIEW; OWNER=CEDAR"
+    },
+    {
+      "id": "vcap_000052",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000052.png",
+      "f1": 0.8889,
+      "gold": "TYPE=FLOW; STEP1=KESTREL; STEP2=XENON; STEP3=ALDER; STEP4=SOLAR; KESTREL=34; XENON=83; ALDER=39; SOLAR=89",
+      "prediction": "TYPE=FLOW; STEP1=KESTREL; STEP2=XENON; STEP3=ALDER; STEP4=SOLAR; KESTREL=34; XENON=83; ALDER=39; SOLAR=89\nTYPE=FLOW; STEP1=KESTREL; STEP2=XENON; STEP3=ALDER; STEP4=SOLAR; KESTREL=34; XENON=8"
+    },
+    {
+      "id": "vcap_000055",
+      "family": "flow",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000055.png",
+      "f1": 0.8889,
+      "gold": "TYPE=FLOW; STEP1=NOVA; STEP2=TUNDRA; STEP3=EMBER; STEP4=UMBER; NOVA=88; TUNDRA=67; EMBER=15; UMBER=68",
+      "prediction": "TYPE=FLOW; STEP1=NOVA; STEP2=TUNDRA; STEP3=EMBER; STEP4=UMBER; NOVA=88; TUNDRA=67; EMBER=15; UMBER=68\nTYPE=FLOW; STEP1=NOVA; STEP2=TUNDRA; STEP3=EMBER; STEP4=UMBER; NOVA=88; TUNDRA=67; EMBER=1"
+    },
+    {
+      "id": "vcap_000061",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "f1": 0.9474,
+      "gold": "TYPE=FLOW; STEP1=FALCON; STEP2=YARROW; STEP3=NOVA; STEP4=MAPLE; FALCON=27; YARROW=80; NOVA=46; MAPLE=56",
+      "prediction": "TYPE=FLOW; STEP1=FALCON; STEP2=YARROW; STEP3=NOVA; STEP4=MAPLE; FALCON=27; YARROW=80; NOVA=46; MAPLE=56; ORDER=TOP\u2192BOTTOM;\nTYPE=FLOW; STEP1=FALCON; STEP2=YARROW; STEP3=NOVA; STEP4=MAPLE; FALCON=27;"
+    },
+    {
+      "id": "vcap_000062",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000062.png",
+      "f1": 0.9474,
+      "gold": "TYPE=FLOW; STEP1=GARNET; STEP2=TUNDRA; STEP3=SOLAR; STEP4=ONYX; GARNET=41; TUNDRA=17; SOLAR=61; ONYX=84",
+      "prediction": "TYPE=FLOW; STEP1=GARNET; STEP2=TUNDRA; STEP3=SOLAR; STEP4=ONYX; GARNET=41; TUNDRA=17; SOLAR=61; ONYX=84; ORDER=TOP\u2192BOTTOM;\nTYPE=FLOW; STEP1=GARNET; STEP2=TUNDRA; STEP3=SOLAR; STEP4=ONYX; GARNET=41"
+    },
+    {
+      "id": "vcap_000063",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "f1": 0.8421,
+      "gold": "TYPE=FLOW; STEP1=VEGA; STEP2=LUMEN; STEP3=QUARTZ; STEP4=YARROW; VEGA=28; LUMEN=74; QUARTZ=61; YARROW=19",
+      "prediction": "TYPE=FLOW; STEP1=VEGA; STEP2=LUMEN; STEP3=QUARTZ; STEP4=YARROW; VEGA=28; LUMEN=74; QUARTZ=61; YARROW=19; ORDER=TOP\u2192BOTTOM;\nTYPE=FLOW; STEP1=VEGA; STEP2=LUMEN; STEP3=QUARTZ; STEP4=YARROW; VEGA=2"
+    },
+    {
+      "id": "vcap_000064",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "f1": 0.9474,
+      "gold": "TYPE=FLOW; STEP1=VEGA; STEP2=DELTA; STEP3=GARNET; STEP4=WILLOW; VEGA=22; DELTA=82; GARNET=40; WILLOW=53",
+      "prediction": "TYPE=FLOW; STEP1=VEGA; STEP2=DELTA; STEP3=GARNET; STEP4=WILLOW; VEGA=22; DELTA=82; GARNET=40; WILLOW=53; ORDER=TOP\u2192BOTTOM;\nTYPE=FLOW; STEP1=VEGA; STEP2=DELTA; STEP3=GARNET; STEP4=WILLOW; VEGA=22; DEL"
+    }
+  ],
+  "stage2_caption": [
+    {
+      "id": "vcap_000013",
+      "family": "chart",
+      "layout": "variant",
+      "image": "data/images/validation/img_000013.png",
+      "f1": 0.8889,
+      "gold": "TYPE=BAR; UMBER=89; PEBBLE=90; LUMEN=34; YARROW=85",
+      "prediction": "UMBER=89; PEBBLE=90; LUMEN=34; YARROW=85"
+    },
+    {
+      "id": "vcap_000017",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000017.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; SOLAR_ALPHA=78; SOLAR_BETA=20; SOLAR_GAMMA=77; TUNDRA_ALPHA=89; TUNDRA_BETA=69; TUNDRA_GAMMA=25; PEBBLE_ALPHA=81; PEBBLE_BETA=50; PEBBLE_GAMMA=20; DELTA_ALPHA=53; DELTA_BETA=71; DELTA_GAMMA=59",
+      "prediction": "TYPE=TABLE; SOLAR_ALPHA=78; SOLAR_BETA=20; SOLAR_GAMMA=77; TUNDRA_ALPHA=89; TUNDRA_BETA=69; TUNDRA_GAMMA=25; PEBBLE_ALPHA=81; PEBBLE_BETA=50; PEBBLE_GAMMA=20; DELTA_ALPHA=53; DELTA_BETA=71"
+    },
+    {
+      "id": "vcap_000018",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000018.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; CEDAR_ALPHA=62; CEDAR_BETA=74; CEDAR_GAMMA=48; VEGA_ALPHA=13; VEGA_BETA=51; VEGA_GAMMA=73; ALDER_ALPHA=33; ALDER_BETA=41; ALDER_GAMMA=24; HARBOR_ALPHA=12; HARBOR_BETA=57; HARBOR_GAMMA=89",
+      "prediction": "TYPE=TABLE; CEDAR_ALPHA=62; CEDAR_BETA=74; CEDAR_GAMMA=48; VEGA_ALPHA=13; VEGA_BETA=51; VEGA_GAMMA=73; ALDER_ALPHA=33; ALDER_BETA=41; ALDER_GAMMA=24; HARBOR_ALPHA=12; HARBOR_BETA=57; HARBOR"
+    },
+    {
+      "id": "vcap_000019",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000019.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; YARROW_ALPHA=89; YARROW_BETA=78; YARROW_GAMMA=30; ONYX_ALPHA=56; ONYX_BETA=64; ONYX_GAMMA=52; LUMEN_ALPHA=24; LUMEN_BETA=17; LUMEN_GAMMA=86; NOVA_ALPHA=20; NOVA_BETA=20; NOVA_GAMMA=66",
+      "prediction": "TYPE=TABLE; YARROW_ALPHA=89; YARROW_BETA=78; YARROW_GAMMA=30; ONYX_ALPHA=56; ONYX_BETA=64; ONYX_GAMMA=52; LUMEN_ALPHA=24; LUMEN_BETA=17; LUMEN_GAMMA=86; NOVA_ALPHA=20; NOVA_BETA"
+    },
+    {
+      "id": "vcap_000020",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000020.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; GARNET_ALPHA=66; GARNET_BETA=58; GARNET_GAMMA=24; EMBER_ALPHA=57; EMBER_BETA=72; EMBER_GAMMA=41; NOVA_ALPHA=13; NOVA_BETA=60; NOVA_GAMMA=77; YARROW_ALPHA=88; YARROW_BETA=56; YARROW_GAMMA=42",
+      "prediction": "TYPE=TABLE; GARNET_ALPHA=66; GARNET_BETA=58; GARNET_GAMMA=24; EMBER_ALPHA=57; EMBER_BETA=72; EMBER_GAMMA=41; NOVA_ALPHA=13; NOVA_BETA=60; NOVA_GAMMA=77; YARROW_ALPHA=88; YARROW_BETA=56;"
+    },
+    {
+      "id": "vcap_000021",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000021.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; VEGA_ALPHA=48; VEGA_BETA=71; VEGA_GAMMA=42; FALCON_ALPHA=24; FALCON_BETA=20; FALCON_GAMMA=72; NOVA_ALPHA=86; NOVA_BETA=56; NOVA_GAMMA=78; MAPLE_ALPHA=26; MAPLE_BETA=30; MAPLE_GAMMA=58",
+      "prediction": "TYPE=TABLE; VEGA_ALPHA=48; VEGA_BETA=71; VEGA_GAMMA=42; FALCON_ALPHA=24; FALCON_BETA=20; FALCON_GAMMA=72; NOVA_ALPHA=86; NOVA_BETA=56; NOVA_GAMMA=78; MAPLE_ALPHA=26; MAPLE_BETA=30; MAPLE"
+    },
+    {
+      "id": "vcap_000022",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000022.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; EMBER_ALPHA=81; EMBER_BETA=44; EMBER_GAMMA=88; SOLAR_ALPHA=43; SOLAR_BETA=75; SOLAR_GAMMA=17; XENON_ALPHA=11; XENON_BETA=43; XENON_GAMMA=12; CEDAR_ALPHA=50; CEDAR_BETA=56; CEDAR_GAMMA=85",
+      "prediction": "TYPE=TABLE; EMBER_ALPHA=81; EMBER_BETA=44; EMBER_GAMMA=88; SOLAR_ALPHA=43; SOLAR_BETA=75; SOLAR_GAMMA=17; XENON_ALPHA=11; XENON_BETA=43; XENON_GAMMA=12; CEDAR_ALPHA=50; CEDAR_BETA=56; CEDAR"
+    },
+    {
+      "id": "vcap_000023",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000023.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; RAVEN_ALPHA=62; RAVEN_BETA=52; RAVEN_GAMMA=12; KESTREL_ALPHA=41; KESTREL_BETA=48; KESTREL_GAMMA=47; FALCON_ALPHA=39; FALCON_BETA=18; FALCON_GAMMA=69; ZEPHYR_ALPHA=25; ZEPHYR_BETA=60; ZEPHYR_GAMMA=17",
+      "prediction": "TYPE=TABLE; RAVEN_ALPHA=62; RAVEN_BETA=52; RAVEN_GAMMA=12; KESTREL_ALPHA=41; KESTREL_BETA=48; KESTREL_GAMMA=47; FALCON_ALPHA=39; FALCON_BETA=18; FALCON_GAMMA=69; ZEPHYR_ALPHA=25; ZEP"
+    },
+    {
+      "id": "vcap_000024",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000024.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; HARBOR_ALPHA=11; HARBOR_BETA=56; HARBOR_GAMMA=29; ONYX_ALPHA=16; ONYX_BETA=17; ONYX_GAMMA=80; ALDER_ALPHA=55; ALDER_BETA=54; ALDER_GAMMA=47; PEBBLE_ALPHA=84; PEBBLE_BETA=33; PEBBLE_GAMMA=84",
+      "prediction": "TYPE=TABLE; HARBOR_ALPHA=11; HARBOR_BETA=56; HARBOR_GAMMA=29; ONYX_ALPHA=16; ONYX_BETA=17; ONYX_GAMMA=80; ALDER_ALPHA=55; ALDER_BETA=54; ALDER_GAMMA=47; PEBBLE_ALPHA=84; PEBBLE_BETA="
+    },
+    {
+      "id": "vcap_000025",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000025.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; ZEPHYR_ALPHA=12; ZEPHYR_BETA=32; ZEPHYR_GAMMA=16; RAVEN_ALPHA=44; RAVEN_BETA=24; RAVEN_GAMMA=59; EMBER_ALPHA=45; EMBER_BETA=23; EMBER_GAMMA=77; FALCON_ALPHA=14; FALCON_BETA=13; FALCON_GAMMA=89",
+      "prediction": "TYPE=TABLE; ZEPHYR_ALPHA=12; ZEPHYR_BETA=32; ZEPHYR_GAMMA=16; RAVEN_ALPHA=44; RAVEN_BETA=24; RAVEN_GAMMA=59; EMBER_ALPHA=45; EMBER_BETA=23; EMBER_GAMMA=77; FALCON_ALPHA=14; FALCON"
+    },
+    {
+      "id": "vcap_000026",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000026.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; HARBOR_ALPHA=40; HARBOR_BETA=38; HARBOR_GAMMA=88; KESTREL_ALPHA=17; KESTREL_BETA=36; KESTREL_GAMMA=26; ONYX_ALPHA=11; ONYX_BETA=70; ONYX_GAMMA=87; GARNET_ALPHA=29; GARNET_BETA=25; GARNET_GAMMA=59",
+      "prediction": "TYPE=TABLE; HARBOR_ALPHA=40; HARBOR_BETA=38; HARBOR_GAMMA=88; KESTREL_ALPHA=17; KESTREL_BETA=36; KESTREL_GAMMA=26; ONYX_ALPHA=11; ONYX_BETA=70; ONYX_GAMMA=87; GARNET_ALPHA=29; GARNET"
+    },
+    {
+      "id": "vcap_000027",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000027.png",
+      "f1": 0.88,
+      "gold": "TYPE=TABLE; FALCON_ALPHA=26; FALCON_BETA=84; FALCON_GAMMA=57; VEGA_ALPHA=47; VEGA_BETA=79; VEGA_GAMMA=71; ALDER_ALPHA=22; ALDER_BETA=19; ALDER_GAMMA=81; ZEPHYR_ALPHA=83; ZEPHYR_BETA=77; ZEPHYR_GAMMA=38",
+      "prediction": "TYPE=TABLE; FALCON_ALPHA=26; FALCON_BETA=84; FALCON_GAMMA=57; VEGA_ALPHA=47; VEGA_BETA=79; VEGA_GAMMA=71; ALDER_ALPHA=22; ALDER_BETA=19; ALDER_GAMMA=81; ZEPHYR_ALPHA=83; ZEPHYR_BETA=7"
+    },
+    {
+      "id": "vcap_000028",
+      "family": "table",
+      "layout": "canonical",
+      "image": "data/images/validation/img_000028.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; SOLAR_ALPHA=82; SOLAR_BETA=17; SOLAR_GAMMA=22; WILLOW_ALPHA=21; WILLOW_BETA=78; WILLOW_GAMMA=12; LUMEN_ALPHA=65; LUMEN_BETA=24; LUMEN_GAMMA=49; FALCON_ALPHA=83; FALCON_BETA=21; FALCON_GAMMA=34",
+      "prediction": "TYPE=TABLE; SOLAR_ALPHA=82; SOLAR_BETA=17; SOLAR_GAMMA=22; WILLOW_ALPHA=21; WILLOW_BETA=78; WILLOW_GAMMA=12; LUMEN_ALPHA=65; LUMEN_BETA=24; LUMEN_GAMMA=49; FALCON_ALPHA=83; FALCON_BETA="
+    },
+    {
+      "id": "vcap_000029",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000029.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; EMBER_ALPHA=19; EMBER_BETA=54; EMBER_GAMMA=50; IVORY_ALPHA=67; IVORY_BETA=57; IVORY_GAMMA=59; ONYX_ALPHA=41; ONYX_BETA=48; ONYX_GAMMA=13; QUARTZ_ALPHA=87; QUARTZ_BETA=47; QUARTZ_GAMMA=68",
+      "prediction": "TYPE=TABLE; EMBER_ALPHA=19; EMBER_BETA=54; EMBER_GAMMA=50; IVORY_ALPHA=67; IVORY_BETA=57; IVORY_GAMMA=59; ONYX_ALPHA=41; ONYX_BETA=48; ONYX_GAMMA=13; QUARTZ_ALPHA=87; QUARTZ_BETA=47;"
+    },
+    {
+      "id": "vcap_000030",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000030.png",
+      "f1": 0.96,
+      "gold": "TYPE=TABLE; ALDER_ALPHA=81; ALDER_BETA=19; ALDER_GAMMA=40; SOLAR_ALPHA=62; SOLAR_BETA=61; SOLAR_GAMMA=27; FALCON_ALPHA=14; FALCON_BETA=82; FALCON_GAMMA=22; TUNDRA_ALPHA=71; TUNDRA_BETA=46; TUNDRA_GAMMA=76",
+      "prediction": "TYPE=TABLE; ALDER_ALPHA=81; ALDER_BETA=19; ALDER_GAMMA=40; SOLAR_ALPHA=62; SOLAR_BETA=61; SOLAR_GAMMA=27; FALCON_ALPHA=14; FALCON_BETA=82; FALCON_GAMMA=22; TUNDRA_ALPHA=71; TUNDRA_BETA=46;"
+    },
+    {
+      "id": "vcap_000031",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000031.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; WILLOW_ALPHA=13; WILLOW_BETA=52; WILLOW_GAMMA=57; YARROW_ALPHA=59; YARROW_BETA=78; YARROW_GAMMA=20; ONYX_ALPHA=45; ONYX_BETA=51; ONYX_GAMMA=83; GARNET_ALPHA=29; GARNET_BETA=17; GARNET_GAMMA=78",
+      "prediction": "TYPE=TABLE; WILLOW_ALPHA=13; WILLOW_BETA=52; WILLOW_GAMMA=57; YARROW_ALPHA=59; YARROW_BETA=78; YARROW_GAMMA=20; ONYX_ALPHA=45; ONYX_BETA=51; ONYX_GAMMA=83; GARNET_ALPHA=29; GARNET"
+    },
+    {
+      "id": "vcap_000032",
+      "family": "table",
+      "layout": "variant",
+      "image": "data/images/validation/img_000032.png",
+      "f1": 0.9167,
+      "gold": "TYPE=TABLE; QUARTZ_ALPHA=26; QUARTZ_BETA=79; QUARTZ_GAMMA=57; LUMEN_ALPHA=87; LUMEN_BETA=25; LUMEN_GAMMA=62; ZEPHYR_ALPHA=34; ZEPHYR_BETA=47; ZEPHYR_GAMMA=36; KESTREL_ALPHA=85; KESTREL_BETA=37; KESTREL_GAMMA=80",
+      "prediction": "TYPE=TABLE; QUARTZ_ALPHA=26; QUARTZ_BETA=79; QUARTZ_GAMMA=57; LUMEN_ALPHA=87; LUMEN_BETA=25; LUMEN_GAMMA=62; ZEPHYR_ALPHA=34; ZEPHYR_BETA=47; ZEPHYR_GAMMA=36; KESTREL_ALPHA=85;"
+    },
+    {
+      "id": "vcap_000061",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000061.png",
+      "f1": 0.9474,
+      "gold": "TYPE=FLOW; STEP1=FALCON; STEP2=YARROW; STEP3=NOVA; STEP4=MAPLE; FALCON=27; YARROW=80; NOVA=46; MAPLE=56",
+      "prediction": "TYPE=FLOW; STEP1=FALCON; STEP2=YARROW; STEP3=NOVA; STEP4=MAPLE; FALCON=27; YARROW=80; NOVA=46; MAPLE=56; ORDER=TOP\u2192BOTTOM"
+    },
+    {
+      "id": "vcap_000063",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000063.png",
+      "f1": 0.9474,
+      "gold": "TYPE=FLOW; STEP1=VEGA; STEP2=LUMEN; STEP3=QUARTZ; STEP4=YARROW; VEGA=28; LUMEN=74; QUARTZ=61; YARROW=19",
+      "prediction": "TYPE=FLOW; STEP1=VEGA; STEP2=LUMEN; STEP3=QUARTZ; STEP4=YARROW; VEGA=28; LUMEN=74; QUARTZ=61; YARROW=19; ORDER=TOP\u2192BOTTOM"
+    },
+    {
+      "id": "vcap_000064",
+      "family": "flow",
+      "layout": "variant",
+      "image": "data/images/validation/img_000064.png",
+      "f1": 0.9474,
+      "gold": "TYPE=FLOW; STEP1=VEGA; STEP2=DELTA; STEP3=GARNET; STEP4=WILLOW; VEGA=22; DELTA=82; GARNET=40; WILLOW=53",
+      "prediction": "TYPE=FLOW; STEP1=VEGA; STEP2=DELTA; STEP3=GARNET; STEP4=WILLOW; VEGA=22; DELTA=82; GARNET=40; WILLOW=53; ORDER=TOP\u2192BOTTOM"
+    }
+  ]
+}

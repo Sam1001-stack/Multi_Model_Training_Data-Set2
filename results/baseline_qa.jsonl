@@ -1,0 +1,256 @@
+{"id": "vqa_000001", "prediction": "46"}
+{"id": "vqa_000002", "prediction": "Raven\n</think>"}
+{"id": "vqa_000003", "prediction": "83 - 43 = 40"}
+{"id": "vqa_000004", "prediction": "83 + 46 = 129"}
+{"id": "vqa_000005", "prediction": "29\n</think>"}
+{"id": "vqa_000006", "prediction": "MAPLE\n</think>"}
+{"id": "vqa_000007", "prediction": "62 - 29 = 33"}
+{"id": "vqa_000008", "prediction": "29 + 62 = 91"}
+{"id": "vqa_000009", "prediction": "79\n</think>"}
+{"id": "vqa_000010", "prediction": "XENON\n</think>"}
+{"id": "vqa_000011", "prediction": "85"}
+{"id": "vqa_000012", "prediction": "37 + 79 = 116"}
+{"id": "vqa_000013", "prediction": "75\n</think>"}
+{"id": "vqa_000014", "prediction": "DELTA\n</think>"}
+{"id": "vqa_000015", "prediction": "85"}
+{"id": "vqa_000016", "prediction": "75 + 34 = 109\n</think>\n\n109"}
+{"id": "vqa_000017", "prediction": "84"}
+{"id": "vqa_000018", "prediction": "YARROW\n</think>"}
+{"id": "vqa_000019", "prediction": "84"}
+{"id": "vqa_000020", "prediction": "60"}
+{"id": "vqa_000021", "prediction": "38\n</think>"}
+{"id": "vqa_000022", "prediction": "PEBBLE\n</think>"}
+{"id": "vqa_000023", "prediction": "83 - 29 = 54"}
+{"id": "vqa_000024", "prediction": "38 + 42 = 80"}
+{"id": "vqa_000025", "prediction": "33"}
+{"id": "vqa_000026", "prediction": "FALCON\n</think>"}
+{"id": "vqa_000027", "prediction": "81 - 17 = 64"}
+{"id": "vqa_000028", "prediction": "81 + 48 = 129\n</think>\n\n129"}
+{"id": "vqa_000029", "prediction": "30"}
+{"id": "vqa_000030", "prediction": "QUARTZ\n</think>\n\nQUARTZ"}
+{"id": "vqa_000031", "prediction": "90"}
+{"id": "vqa_000032", "prediction": "30 + 90 = 120"}
+{"id": "vqa_000033", "prediction": "59\n</think>"}
+{"id": "vqa_000034", "prediction": "Vega\n</think>\n\nVega"}
+{"id": "vqa_000035", "prediction": "70 - 49 = 21"}
+{"id": "vqa_000036", "prediction": "62 + 70 = 132"}
+{"id": "vqa_000037", "prediction": "14"}
+{"id": "vqa_000038", "prediction": "CEDAR\n</think>\n\nCEDAR"}
+{"id": "vqa_000039", "prediction": "87 - 14 = 73"}
+{"id": "vqa_000040", "prediction": "14 + 24 = 38\n</think>\n\n38"}
+{"id": "vqa_000041", "prediction": "72"}
+{"id": "vqa_000042", "prediction": "IVORY\n</think>"}
+{"id": "vqa_000043", "prediction": "72 - 33 = 39"}
+{"id": "vqa_000044", "prediction": "72 + 36 = 108\n</think>\n\n108"}
+{"id": "vqa_000045", "prediction": "46\n</think>"}
+{"id": "vqa_000046", "prediction": "SOLAR\n</think>"}
+{"id": "vqa_000047", "prediction": "71 - 21 = 50"}
+{"id": "vqa_000048", "prediction": "27"}
+{"id": "vqa_000049", "prediction": "90"}
+{"id": "vqa_000050", "prediction": "PEBBLE\n</think>"}
+{"id": "vqa_000051", "prediction": "96"}
+{"id": "vqa_000052", "prediction": "89 + 34 = 123\n</think>\n\n123"}
+{"id": "vqa_000053", "prediction": "34"}
+{"id": "vqa_000054", "prediction": "YARROW\n</think>\n\nYARROW"}
+{"id": "vqa_000055", "prediction": "61"}
+{"id": "vqa_000056", "prediction": "31"}
+{"id": "vqa_000057", "prediction": "48"}
+{"id": "vqa_000058", "prediction": "WILLOW\n</think>\n\nWILLOW"}
+{"id": "vqa_000059", "prediction": "81 - 21 = 60"}
+{"id": "vqa_000060", "prediction": "21 + 48 = 69\n</think>\n\n69"}
+{"id": "vqa_000061", "prediction": "79\n</think>"}
+{"id": "vqa_000062", "prediction": "Cedar\n</think>\n\nCedar"}
+{"id": "vqa_000063", "prediction": "79 - 17 = 62"}
+{"id": "vqa_000064", "prediction": "79 + 56 = 135\n</think>\n\n135"}
+{"id": "vqa_000065", "prediction": "71"}
+{"id": "vqa_000066", "prediction": "89"}
+{"id": "vqa_000067", "prediction": "DELTA\n</think>"}
+{"id": "vqa_000068", "prediction": "56"}
+{"id": "vqa_000069", "prediction": "41"}
+{"id": "vqa_000070", "prediction": "33"}
+{"id": "vqa_000071", "prediction": "HARBOR\n</think>\n\nHARBOR"}
+{"id": "vqa_000072", "prediction": "87"}
+{"id": "vqa_000073", "prediction": "66"}
+{"id": "vqa_000074", "prediction": "66"}
+{"id": "vqa_000075", "prediction": "Yarrow\n</think>\n\nYarrow"}
+{"id": "vqa_000076", "prediction": "20"}
+{"id": "vqa_000077", "prediction": "72"}
+{"id": "vqa_000078", "prediction": "88\n</think>"}
+{"id": "vqa_000079", "prediction": "GARNET\n</think>\n\nGARNET"}
+{"id": "vqa_000080", "prediction": "7"}
+{"id": "vqa_000081", "prediction": "24"}
+{"id": "vqa_000082", "prediction": "58"}
+{"id": "vqa_000083", "prediction": "NOVA\n</think>"}
+{"id": "vqa_000084", "prediction": "58"}
+{"id": "vqa_000085", "prediction": "85\n</think>"}
+{"id": "vqa_000086", "prediction": "85"}
+{"id": "vqa_000087", "prediction": "CEDAR\n</think>\n\nCEDAR"}
+{"id": "vqa_000088", "prediction": "42"}
+{"id": "vqa_000089", "prediction": "41"}
+{"id": "vqa_000090", "prediction": "41"}
+{"id": "vqa_000091", "prediction": "FALCON\n</think>\n\nFALCON"}
+{"id": "vqa_000092", "prediction": "60"}
+{"id": "vqa_000093", "prediction": "84"}
+{"id": "vqa_000094", "prediction": "83"}
+{"id": "vqa_000095", "prediction": "PEBBLE\n</think>\n\nPEBBLE"}
+{"id": "vqa_000096", "prediction": "55"}
+{"id": "vqa_000097", "prediction": "77"}
+{"id": "vqa_000098", "prediction": "59\n</think>"}
+{"id": "vqa_000099", "prediction": "Raven\n</think>\n\nRaven"}
+{"id": "vqa_000100", "prediction": "30"}
+{"id": "vqa_000101", "prediction": "25\n</think>"}
+{"id": "vqa_000102", "prediction": "254\n</think>"}
+{"id": "vqa_000103", "prediction": "GARNET\n</think>\n\nGARNET"}
+{"id": "vqa_000104", "prediction": "11"}
+{"id": "vqa_000105", "prediction": "77\n</think>"}
+{"id": "vqa_000106", "prediction": "79\n</think>\n\n79"}
+{"id": "vqa_000107", "prediction": "FALCON\n</think>\n\nFALCON"}
+{"id": "vqa_000108", "prediction": "8"}
+{"id": "vqa_000109", "prediction": "21\n</think>"}
+{"id": "vqa_000110", "prediction": "12"}
+{"id": "vqa_000111", "prediction": "FALCON\n</think>\n\nFALCON"}
+{"id": "vqa_000112", "prediction": "15"}
+{"id": "vqa_000113", "prediction": "57\n</think>"}
+{"id": "vqa_000114", "prediction": "68"}
+{"id": "vqa_000115", "prediction": "QUARTZ\n</think>\n\nQUARTZ"}
+{"id": "vqa_000116", "prediction": "49"}
+{"id": "vqa_000117", "prediction": "61\n</think>"}
+{"id": "vqa_000118", "prediction": "14 + 82 + 22 = 118\n</think>\n\n118"}
+{"id": "vqa_000119", "prediction": "FALCON\n</think>\n\nFALCON"}
+{"id": "vqa_000120", "prediction": "28"}
+{"id": "vqa_000121", "prediction": "83"}
+{"id": "vqa_000122", "prediction": "13 + 52 + 57 = 122\n</think>\n\n122"}
+{"id": "vqa_000123", "prediction": "GARNET\n</think>\n\nGARNET"}
+{"id": "vqa_000124", "prediction": "5"}
+{"id": "vqa_000125", "prediction": "62"}
+{"id": "vqa_000126", "prediction": "26"}
+{"id": "vqa_000127", "prediction": "KESTREL\n</think>"}
+{"id": "vqa_000128", "prediction": "8"}
+{"id": "vqa_000129", "prediction": "SA-722\n</think>"}
+{"id": "vqa_000130", "prediction": "37 + 5 = 42\n</think>\n\n42"}
+{"id": "vqa_000131", "prediction": "OPEN\n</think>"}
+{"id": "vqa_000132", "prediction": "ALDER\n</think>"}
+{"id": "vqa_000133", "prediction": "KG-130\n</think>"}
+{"id": "vqa_000134", "prediction": "59\n</think>"}
+{"id": "vqa_000135", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000136", "prediction": "GARNET\n</think>"}
+{"id": "vqa_000137", "prediction": "KC-462\n</think>"}
+{"id": "vqa_000138", "prediction": "87\n</think>"}
+{"id": "vqa_000139", "prediction": "OPEN\n</think>"}
+{"id": "vqa_000140", "prediction": "ONYX\n</think>"}
+{"id": "vqa_000141", "prediction": "RD-295\n</think>"}
+{"id": "vqa_000142", "prediction": "89\n</think>"}
+{"id": "vqa_000143", "prediction": "OPEN\n</think>"}
+{"id": "vqa_000144", "prediction": "ZEPHYR\n</think>"}
+{"id": "vqa_000145", "prediction": "PC-350\n</think>"}
+{"id": "vqa_000146", "prediction": "37"}
+{"id": "vqa_000147", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000148", "prediction": "LUMEN\n</think>"}
+{"id": "vqa_000149", "prediction": "XG-554\n</think>"}
+{"id": "vqa_000150", "prediction": "38\n</think>"}
+{"id": "vqa_000151", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000152", "prediction": "WILLOW\n</think>"}
+{"id": "vqa_000153", "prediction": "XX-160\n</think>"}
+{"id": "vqa_000154", "prediction": "48\n</think>"}
+{"id": "vqa_000155", "prediction": "REVIEW\n</think>"}
+{"id": "vqa_000156", "prediction": "CEDAR\n</think>"}
+{"id": "vqa_000157", "prediction": "NG-312\n</think>"}
+{"id": "vqa_000158", "prediction": "86 + 5 = 91\n</think>\n\n91"}
+{"id": "vqa_000159", "prediction": "REVIEW\n</think>"}
+{"id": "vqa_000160", "prediction": "GARNET\n</think>"}
+{"id": "vqa_000161", "prediction": "NC-528\n</think>"}
+{"id": "vqa_000162", "prediction": "25\n</think>"}
+{"id": "vqa_000163", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000164", "prediction": "LUMEN\n</think>"}
+{"id": "vqa_000165", "prediction": "NB-693\n</think>"}
+{"id": "vqa_000166", "prediction": "86 + 5 = 91\n</think>\n\n91"}
+{"id": "vqa_000167", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000168", "prediction": "RAVEN\n</think>"}
+{"id": "vqa_000169", "prediction": "PK-194\n</think>"}
+{"id": "vqa_000170", "prediction": "61\n</think>"}
+{"id": "vqa_000171", "prediction": "OPEN\n</think>"}
+{"id": "vqa_000172", "prediction": "NOVA\n</think>"}
+{"id": "vqa_000173", "prediction": "WK-979\n</think>"}
+{"id": "vqa_000174", "prediction": "98\n</think>"}
+{"id": "vqa_000175", "prediction": "REVIEW\n</think>"}
+{"id": "vqa_000176", "prediction": "VEGA\n</think>"}
+{"id": "vqa_000177", "prediction": "KB - 848\n</think>"}
+{"id": "vqa_000178", "prediction": "30\n</think>"}
+{"id": "vqa_000179", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000180", "prediction": "GARNET\n</think>"}
+{"id": "vqa_000181", "prediction": "NJ-482\n</think>"}
+{"id": "vqa_000182", "prediction": "48"}
+{"id": "vqa_000183", "prediction": "REVIEW\n</think>"}
+{"id": "vqa_000184", "prediction": "ONYX\n</think>"}
+{"id": "vqa_000185", "prediction": "VC-557\n</think>"}
+{"id": "vqa_000186", "prediction": "35\n</think>"}
+{"id": "vqa_000187", "prediction": "REVIEW\n</think>"}
+{"id": "vqa_000188", "prediction": "IVORY\n</think>"}
+{"id": "vqa_000189", "prediction": "WA-132\n</think>"}
+{"id": "vqa_000190", "prediction": "35\n</think>"}
+{"id": "vqa_000191", "prediction": "CLOSED\n</think>"}
+{"id": "vqa_000192", "prediction": "MAPLE\n</think>"}
+{"id": "vqa_000193", "prediction": "XENON\n</think>"}
+{"id": "vqa_000194", "prediction": "Raven\n</think>"}
+{"id": "vqa_000195", "prediction": "58\n</think>"}
+{"id": "vqa_000196", "prediction": "59\n</think>"}
+{"id": "vqa_000197", "prediction": "IVORY\n</think>"}
+{"id": "vqa_000198", "prediction": "KESTREL\n</think>"}
+{"id": "vqa_000199", "prediction": "66\n</think>"}
+{"id": "vqa_000200", "prediction": "65"}
+{"id": "vqa_000201", "prediction": "ONyx\n</think>"}
+{"id": "vqa_000202", "prediction": "QUARTZ\n</think>"}
+{"id": "vqa_000203", "prediction": "27\n</think>"}
+{"id": "vqa_000204", "prediction": "83\n</think>"}
+{"id": "vqa_000205", "prediction": "KESTREL\n</think>"}
+{"id": "vqa_000206", "prediction": "ALDER\n</think>"}
+{"id": "vqa_000207", "prediction": "83\n</think>"}
+{"id": "vqa_000208", "prediction": "37\n</think>"}
+{"id": "vqa_000209", "prediction": "IVORY\n</think>"}
+{"id": "vqa_000210", "prediction": "LUMEN\n</think>"}
+{"id": "vqa_000211", "prediction": "51\n</think>"}
+{"id": "vqa_000212", "prediction": "51 + 37 = 88\n</think>\n\n88"}
+{"id": "vqa_000213", "prediction": "IVORY\n</think>"}
+{"id": "vqa_000214", "prediction": "QUARTZ\n</think>"}
+{"id": "vqa_000215", "prediction": "22\n</think>"}
+{"id": "vqa_000216", "prediction": "27"}
+{"id": "vqa_000217", "prediction": "NOVA\n</think>"}
+{"id": "vqa_000218", "prediction": "EMBER\n</think>"}
+{"id": "vqa_000219", "prediction": "68\n</think>"}
+{"id": "vqa_000220", "prediction": "144\n</think>"}
+{"id": "vqa_000221", "prediction": "DELTA\n</think>\n\nDELTA"}
+{"id": "vqa_000222", "prediction": "PEBBLE\n</think>"}
+{"id": "vqa_000223", "prediction": "56\n</think>"}
+{"id": "vqa_000224", "prediction": "58\n</think>"}
+{"id": "vqa_000225", "prediction": "BIRCH\n</think>\n\nBIRCH"}
+{"id": "vqa_000226", "prediction": "TUNDRA\n</think>"}
+{"id": "vqa_000227", "prediction": "33\n</think>"}
+{"id": "vqa_000228", "prediction": "57 + 33 = 90\n</think>\n\n90"}
+{"id": "vqa_000229", "prediction": "KESTREL\n</think>"}
+{"id": "vqa_000230", "prediction": "Yarrow\n</think>"}
+{"id": "vqa_000231", "prediction": "66\n</think>"}
+{"id": "vqa_000232", "prediction": "26 + 66 = 92\n</think>\n\n92"}
+{"id": "vqa_000233", "prediction": "Tundra\n</think>\n\nTundra"}
+{"id": "vqa_000234", "prediction": "VEGA\n</think>"}
+{"id": "vqa_000235", "prediction": "60\n</think>"}
+{"id": "vqa_000236", "prediction": "19"}
+{"id": "vqa_000237", "prediction": "PEBBBLE\n</think>"}
+{"id": "vqa_000238", "prediction": "NOVA\n</think>"}
+{"id": "vqa_000239", "prediction": "42\n</think>"}
+{"id": "vqa_000240", "prediction": "42 + 51 = 93\n</think>\n\n93"}
+{"id": "vqa_000241", "prediction": "1. FALCON\n</think>"}
+{"id": "vqa_000242", "prediction": "3. NOVA\n</think>"}
+{"id": "vqa_000243", "prediction": "56\n</think>"}
+{"id": "vqa_000244", "prediction": "104\n</think>"}
+{"id": "vqa_000245", "prediction": "1. GARNET\n</think>"}
+{"id": "vqa_000246", "prediction": "3. SOLAR\n</think>"}
+{"id": "vqa_000247", "prediction": "41\n</think>"}
+{"id": "vqa_000248", "prediction": "41 + 84 = 125\n</think>\n\n125"}
+{"id": "vqa_000249", "prediction": "1. VEGA\n</think>"}
+{"id": "vqa_000250", "prediction": "3. QUARTZ\n</think>"}
+{"id": "vqa_000251", "prediction": "74\n</think>"}
+{"id": "vqa_000252", "prediction": "28 + 19 = 47\n</think>\n\n47"}
+{"id": "vqa_000253", "prediction": "1. VEGA\n</think>"}
+{"id": "vqa_000254", "prediction": "3. GARNET\n</think>"}
+{"id": "vqa_000255", "prediction": "22\n</think>"}
+{"id": "vqa_000256", "prediction": "22 + 53 = 75\n</think>\n\n75"}

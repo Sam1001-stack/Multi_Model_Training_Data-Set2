@@ -1,0 +1,10 @@
+{
+  "base_model": "Qwen/Qwen3.5-0.8B-Base",
+  "data_root": "C:/Users/user/Qwen35_08B_Multimodal_Challenge/Qwen35_08B_Multimodal_Challenge_Candidate",
+  "min_pixels": 65536,
+  "max_pixels": 131072,
+  "seed": 42,
+  "caption_max_new_tokens": 96,
+  "qa_max_new_tokens": 24,
+  "num_threads": 8
+}

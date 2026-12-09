@@ -1,0 +1,7 @@
+{
+  "sequence_length": 161,
+  "prompt_tokens": 157,
+  "supervised_tokens": 4,
+  "masked_preview": "<|im_start|>system\nAnswer with only the final value. No words besides that value.<|im_end|>\n<|im_start|>user\n<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|",
+  "supervised_preview": "27<|im_end|>\n"
+}

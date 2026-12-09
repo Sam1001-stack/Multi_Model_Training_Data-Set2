@@ -1,0 +1,238 @@
+{
+  "baseline": {
+    "caption": {
+      "task": "caption",
+      "n": 64,
+      "missing": 0,
+      "extra": 0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "f1_by_family": {
+        "chart": 0.0,
+        "flow": 0.0,
+        "form": 0.0,
+        "table": 0.0
+      },
+      "f1_by_layout": {
+        "canonical": 0.0,
+        "variant": 0.0
+      },
+      "f1_by_family_layout": {
+        "chart": 0.0,
+        "chart|canonical": 0.0,
+        "chart|variant": 0.0,
+        "flow": 0.0,
+        "flow|canonical": 0.0,
+        "flow|variant": 0.0,
+        "form": 0.0,
+        "form|canonical": 0.0,
+        "form|variant": 0.0,
+        "table": 0.0,
+        "table|canonical": 0.0,
+        "table|variant": 0.0
+      },
+      "n_by_layout": {
+        "canonical": 48,
+        "variant": 16
+      }
+    },
+    "qa": {
+      "task": "qa",
+      "n": 256,
+      "missing": 0,
+      "extra": 0,
+      "accuracy": 0.0859375,
+      "accuracy_by_family": {
+        "chart": 0.140625,
+        "flow": 0.0,
+        "form": 0.03125,
+        "table": 0.171875
+      },
+      "accuracy_by_task_type": {
+        "arithmetic": 0.03125,
+        "difference": 0.03125,
+        "lookup": 0.19791666666666666,
+        "maximum": 0.0,
+        "sequence": 0.0
+      },
+      "accuracy_by_layout": {
+        "canonical": 0.078125,
+        "variant": 0.109375
+      },
+      "accuracy_by_family_layout": {
+        "chart": 0.140625,
+        "chart|canonical": 0.125,
+        "chart|variant": 0.1875,
+        "flow": 0.0,
+        "flow|canonical": 0.0,
+        "flow|variant": 0.0,
+        "form": 0.03125,
+        "form|canonical": 0.020833333333333332,
+        "form|variant": 0.0625,
+        "table": 0.171875,
+        "table|canonical": 0.16666666666666666,
+        "table|variant": 0.1875
+      },
+      "accuracy_by_task_type_layout": {
+        "arithmetic": 0.03125,
+        "arithmetic|canonical": 0.020833333333333332,
+        "arithmetic|variant": 0.0625,
+        "difference": 0.03125,
+        "difference|canonical": 0.0,
+        "difference|variant": 0.125,
+        "lookup": 0.19791666666666666,
+        "lookup|canonical": 0.19444444444444445,
+        "lookup|variant": 0.20833333333333334,
+        "maximum": 0.0,
+        "maximum|canonical": 0.0,
+        "maximum|variant": 0.0,
+        "sequence": 0.0,
+        "sequence|canonical": 0.0,
+        "sequence|variant": 0.0
+      },
+      "n_by_layout": {
+        "canonical": 192,
+        "variant": 64
+      }
+    }
+  },
+  "stage1": {
+    "caption": {
+      "task": "caption",
+      "n": 64,
+      "missing": 0,
+      "extra": 0,
+      "macro_precision": 0.9851810515873016,
+      "macro_recall": 0.9625114468864469,
+      "macro_f1": 0.9726947577276525,
+      "f1_by_family": {
+        "chart": 1.0,
+        "flow": 0.966374269005848,
+        "form": 0.9910714285714286,
+        "table": 0.9333333333333333
+      },
+      "f1_by_layout": {
+        "canonical": 0.9753108465608465,
+        "variant": 0.9648464912280702
+      },
+      "f1_by_family_layout": {
+        "chart": 1.0,
+        "chart|canonical": 1.0,
+        "chart|variant": 1.0,
+        "flow": 0.966374269005848,
+        "flow|canonical": 0.9814814814814815,
+        "flow|variant": 0.9210526315789475,
+        "form": 0.9910714285714286,
+        "form|canonical": 0.9880952380952381,
+        "form|variant": 1.0,
+        "table": 0.9333333333333333,
+        "table|canonical": 0.9316666666666666,
+        "table|variant": 0.9383333333333334
+      },
+      "n_by_layout": {
+        "canonical": 48,
+        "variant": 16
+      }
+    }
+  },
+  "stage2": {
+    "qa": {
+      "task": "qa",
+      "n": 256,
+      "missing": 0,
+      "extra": 0,
+      "accuracy": 0.9609375,
+      "accuracy_by_family": {
+        "chart": 1.0,
+        "flow": 1.0,
+        "form": 1.0,
+        "table": 0.84375
+      },
+      "accuracy_by_task_type": {
+        "arithmetic": 0.953125,
+        "difference": 0.8125,
+        "lookup": 1.0,
+        "maximum": 0.96875,
+        "sequence": 1.0
+      },
+      "accuracy_by_layout": {
+        "canonical": 0.9635416666666666,
+        "variant": 0.953125
+      },
+      "accuracy_by_family_layout": {
+        "chart": 1.0,
+        "chart|canonical": 1.0,
+        "chart|variant": 1.0,
+        "flow": 1.0,
+        "flow|canonical": 1.0,
+        "flow|variant": 1.0,
+        "form": 1.0,
+        "form|canonical": 1.0,
+        "form|variant": 1.0,
+        "table": 0.84375,
+        "table|canonical": 0.8541666666666666,
+        "table|variant": 0.8125
+      },
+      "accuracy_by_task_type_layout": {
+        "arithmetic": 0.953125,
+        "arithmetic|canonical": 0.9583333333333334,
+        "arithmetic|variant": 0.9375,
+        "difference": 0.8125,
+        "difference|canonical": 0.8333333333333334,
+        "difference|variant": 0.75,
+        "lookup": 1.0,
+        "lookup|canonical": 1.0,
+        "lookup|variant": 1.0,
+        "maximum": 0.96875,
+        "maximum|canonical": 0.9583333333333334,
+        "maximum|variant": 1.0,
+        "sequence": 1.0,
+        "sequence|canonical": 1.0,
+        "sequence|variant": 1.0
+      },
+      "n_by_layout": {
+        "canonical": 192,
+        "variant": 64
+      }
+    },
+    "caption": {
+      "task": "caption",
+      "n": 64,
+      "missing": 0,
+      "extra": 0,
+      "macro_precision": 0.9940104166666667,
+      "macro_recall": 0.9668269230769231,
+      "macro_f1": 0.9791301169590644,
+      "f1_by_family": {
+        "chart": 0.9930555555555556,
+        "flow": 0.9901315789473685,
+        "form": 1.0,
+        "table": 0.9333333333333333
+      },
+      "f1_by_layout": {
+        "canonical": 0.9829166666666667,
+        "variant": 0.9677704678362573
+      },
+      "f1_by_family_layout": {
+        "chart": 0.9930555555555556,
+        "chart|canonical": 1.0,
+        "chart|variant": 0.9722222222222222,
+        "flow": 0.9901315789473685,
+        "flow|canonical": 1.0,
+        "flow|variant": 0.9605263157894737,
+        "form": 1.0,
+        "form|canonical": 1.0,
+        "form|variant": 1.0,
+        "table": 0.9333333333333333,
+        "table|canonical": 0.9316666666666666,
+        "table|variant": 0.9383333333333334
+      },
+      "n_by_layout": {
+        "canonical": 48,
+        "variant": 16
+      }
+    }
+  },
+  "optional_direct_sft": null
+}

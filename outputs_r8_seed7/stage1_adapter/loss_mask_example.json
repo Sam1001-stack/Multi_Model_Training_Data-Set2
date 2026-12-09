@@ -1,0 +1,7 @@
+{
+  "sequence_length": 226,
+  "prompt_tokens": 123,
+  "supervised_tokens": 103,
+  "masked_preview": "<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image",
+  "supervised_preview": "TYPE=TABLE; SOLAR_ALPHA=13; SOLAR_BETA=16; SOLAR_GAMMA=43; MAPLE_ALPHA=34; MAPLE_BETA=14; MAPLE_GAMMA=24; HARBOR_ALPHA=67; HARBOR_BETA=51; HARBOR_GAMMA=25; IVORY_ALPHA=28; IVORY_BETA=43; IVORY_GAMMA=61<|endoftext|>"
+}

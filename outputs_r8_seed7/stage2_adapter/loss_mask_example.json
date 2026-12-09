@@ -1,0 +1,7 @@
+{
+  "sequence_length": 139,
+  "prompt_tokens": 136,
+  "supervised_tokens": 3,
+  "masked_preview": "<|im_start|>user\n<|vision_start|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|image_pad|><|i",
+  "supervised_preview": "72<|im_end|>"
+}
